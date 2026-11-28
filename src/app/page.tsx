@@ -194,14 +194,17 @@ export default function Home() {
               МОДАНЕТ.БГ е вашият партньор за технологично надграждане. От 2018 г.
               предлагаме решения, които подпомагат успешния бизнес растеж.
             </p>
-            <ol className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-5">
+            <ol className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-5">
               {timeline.map((t) => (
-                <li key={t.year} className="flex flex-col gap-2">
-                  <span className="text-[30px] font-extrabold tracking-tight text-accent">
+                <li
+                  key={t.year}
+                  className="flex flex-col gap-3 border-t-2 border-ink pt-5"
+                >
+                  <span className="text-6xl font-extrabold leading-none tracking-[-0.04em] text-accent lg:text-[64px]">
                     {t.year}
                   </span>
-                  <h3 className="text-[17px] font-extrabold">{t.title}</h3>
-                  <p className="text-sm leading-relaxed text-muted">{t.text}</p>
+                  <h3 className="mt-2 text-lg font-extrabold">{t.title}</h3>
+                  <p className="text-[15px] leading-relaxed text-muted">{t.text}</p>
                 </li>
               ))}
             </ol>
