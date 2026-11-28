@@ -10,7 +10,7 @@ export const enabledLocales = config.enabled as AppLocale[];
 export const defaultLocale = config.defaultLocale as AppLocale;
 
 const seg = (o: Record<AppLocale, string>) => o;
-const machines = seg({
+export const machines = seg({
   bg: "mashini",
   en: "machines",
   ro: "masini",

@@ -1,13 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
-import createMiddleware from "next-intl/middleware";
-import { defaultLocale, enabledLocales, routing, type AppLocale } from "./i18n/routing";
+import { defaultLocale, enabledLocales, type AppLocale } from "./i18n/routing";
 
 // Език по държава на посетителя (по IP). Държава без свой език → английски.
 const byCountry: Record<string, AppLocale> = {
   BG: "bg", RO: "ro", MD: "ro", RS: "sr", MK: "mk", AL: "sq", XK: "sq",
 };
-
-const intl = createMiddleware(routing);
 
 function clientIp(req: NextRequest) {
   const xff = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
@@ -26,6 +23,8 @@ async function countryOf(ip?: string) {
 }
 
 async function pick(req: NextRequest): Promise<AppLocale> {
+  const saved = req.cookies.get("NEXT_LOCALE")?.value as AppLocale | undefined;
+  if (saved && enabledLocales.includes(saved)) return saved;
   const country = await countryOf(clientIp(req));
   if (country) {
     const l = byCountry[country];
@@ -40,18 +39,17 @@ async function pick(req: NextRequest): Promise<AppLocale> {
   return defaultLocale;
 }
 
+// Адрес без език (/ или /mashini) → с език. Адреси с език минават непроменени.
 export default async function proxy(req: NextRequest) {
-  // Само при вход от началната страница и само ако посетителят не е избирал език ръчно.
-  if (req.nextUrl.pathname === "/") {
-    const saved = req.cookies.get("NEXT_LOCALE")?.value as AppLocale | undefined;
-    const locale = saved && enabledLocales.includes(saved) ? saved : await pick(req);
-    const url = req.nextUrl.clone();
-    url.pathname = `/${locale}`;
-    const res = NextResponse.redirect(url);
-    res.headers.set("Cache-Control", "private, no-store");
-    return res;
-  }
-  return intl(req);
+  const { pathname } = req.nextUrl;
+  const first = pathname.split("/")[1] as AppLocale;
+  if (enabledLocales.includes(first)) return NextResponse.next();
+
+  const url = req.nextUrl.clone();
+  url.pathname = `/${await pick(req)}${pathname === "/" ? "" : pathname}`;
+  const res = NextResponse.redirect(url);
+  res.headers.set("Cache-Control", "private, no-store");
+  return res;
 }
 
 export const config = {
