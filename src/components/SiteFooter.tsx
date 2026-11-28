@@ -1,9 +1,22 @@
-import Link from "next/link";
+import { getTranslations } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
+import type { AppLocale } from "@/i18n/routing";
 import { Logo } from "@/components/Logo";
 import { Container } from "@/components/ui";
-import { site } from "@/data/site";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { phoneHref, portalUrl, site } from "@/lib/catalog";
 
-export function SiteFooter() {
+export async function SiteFooter({
+  locale,
+  availability,
+  langNames,
+}: {
+  locale: AppLocale;
+  availability: Record<string, string[]>;
+  langNames: Record<string, string>;
+}) {
+  const t = await getTranslations({ locale, namespace: "footer" });
+  const tl = await getTranslations({ locale, namespace: "lang" });
   const linkCls = "text-muted hover:text-accent-ink";
   return (
     <footer>
@@ -13,24 +26,25 @@ export function SiteFooter() {
             <Logo className="h-9 w-auto text-ink" />
             <div className="flex flex-wrap gap-x-16 gap-y-8 text-[15px]">
               <div className="flex flex-col gap-2.5">
-                <span className="font-extrabold">Машини</span>
-                <Link href="/machines" className={linkCls}>Каталог</Link>
-                <Link href="/#services" className={linkCls}>Услуги</Link>
+                <span className="font-extrabold">{t("machines")}</span>
+                <Link href="/machines" className={linkCls}>{t("catalog")}</Link>
+                <Link href={{ pathname: "/", hash: "services" }} className={linkCls}>{t("services")}</Link>
               </div>
               <div className="flex flex-col gap-2.5">
-                <span className="font-extrabold">Фирма</span>
-                <Link href="/#about" className={linkCls}>За нас</Link>
-                <a href={site.portalUrl} className={linkCls}>Портал</a>
+                <span className="font-extrabold">{t("company")}</span>
+                <Link href={{ pathname: "/", hash: "about" }} className={linkCls}>{t("about")}</Link>
+                <a href={portalUrl} className={linkCls}>{t("portal")}</a>
               </div>
               <div className="flex flex-col gap-2.5">
-                <span className="font-extrabold">Контакти</span>
-                <a href={site.phoneHref} className={linkCls}>{site.phone}</a>
-                <a href={`mailto:${site.email}`} className={linkCls}>{site.email}</a>
+                <span className="font-extrabold">{t("contacts")}</span>
+                <a href={phoneHref} className={linkCls}>{site.contact.phone}</a>
+                <a href={`mailto:${site.contact.email}`} className={linkCls}>{site.contact.email}</a>
               </div>
             </div>
           </div>
-          <div className="border-t border-line pt-5 text-[13px] text-muted">
-            © 2026 {site.legalName}
+          <div className="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5 text-[13px] text-muted">
+            <span>{t("rights")}</span>
+            <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} />
           </div>
         </div>
       </Container>

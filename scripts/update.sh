@@ -8,11 +8,11 @@ main() {
   set -e
   cd "$(dirname "$0")/.."
   echo "== Код от GitHub"
+  # стари файлове от предишни версии (напр. src/app/page.tsx) не бива да остават
+  rm -rf src data messages
   curl -fsSL -o /tmp/modanet.tar.gz \
     https://codeload.github.com/ntatov/web.modanet.bg/tar.gz/refs/heads/main
   tar -xzf /tmp/modanet.tar.gz -C . --strip-components=1
-  echo "== Снимки"
-  sh scripts/fetch-images.sh
   echo "== Пакети"
   npm ci
   echo "== Билд"

@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "cnc-cutting": "CNC рязане",
+    "special-cutting": "Специализирано рязане и пресоване",
+    "plotters": "Плотери",
+    "spreading-inspection": "Разстилане, контрол и разтръскване",
+    "design-cad": "Design CAD",
+    "sewing": "Шевни машини",
+    "garment-equipment": "Оборудване за конфекция",
+    "tables-qc": "Маси, стойки и контрол на качеството",
+    "foam-cutting": "Машини за рязане на дунапрен · Alfa Makine"
+  },
+  "subcategories": {
+    "cnc-cutting-1": "Еднослойни",
+    "cnc-cutting-2": "Многослойни",
+    "special-cutting-1": "Ленти, преси, трион",
+    "plotters-1": "Dante",
+    "spreading-inspection-1": "Разстилане",
+    "spreading-inspection-2": "Контрол и разтръскване",
+    "design-cad-1": "Софтуер",
+    "sewing-1": "Индустриални машини",
+    "garment-equipment-1": "Кошове, стойки, стелажи",
+    "tables-qc-1": "Работни места",
+    "tables-qc-2": "Контрол и логистика",
+    "foam-cutting-1": "CNC и ротационни",
+    "foam-cutting-2": "Вертикални",
+    "foam-cutting-3": "Хоризонтални"
+  }
+}

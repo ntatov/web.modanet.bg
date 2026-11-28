@@ -1,0 +1,614 @@
+{
+  "golden-cut-tk-2316": {
+    "name": "Golden Cut TK 2316",
+    "summary": "Mașină automată de tăiere într-un singur strat pentru țesături și materiale compozite.",
+    "highlights": [
+      "160×160 – 230×180 cm",
+      "până la 1500 mm/s"
+    ],
+    "specs": [
+      [
+        "Modele / suprafață de lucru",
+        "1616V 160×160 · 1618V 160×180 · 1620V 160×200 · 1622V 160×220 · 2316V 230×160 · 2318V 230×180 cm"
+      ],
+      [
+        "Viteză de tăiere",
+        "până la 1500 mm/s"
+      ],
+      [
+        "Perforare",
+        "6 găuri/s"
+      ],
+      [
+        "Înălțimea sculei",
+        "50 mm"
+      ],
+      [
+        "Precizie",
+        "0,1 mm"
+      ],
+      [
+        "Viteză de trasare",
+        "95 m²/h"
+      ],
+      [
+        "Format fișier",
+        "HPGL"
+      ],
+      [
+        "Interfață",
+        "Ethernet / Wi-Fi"
+      ],
+      [
+        "Fixarea materialului",
+        "Vacuum"
+      ],
+      [
+        "Alimentare",
+        "110/220 V, 50–60 Hz"
+      ],
+      [
+        "Siguranță",
+        "Cortină de lumină"
+      ]
+    ],
+    "features": [
+      "Construcție industrială solidă",
+      "Sistem nou de vacuum cu aspirație constantă",
+      "Funcționează 24 de ore pe zi",
+      "Capete de tăiere multifuncționale",
+      "Nivel redus de zgomot, schimbare ușoară a sculei"
+    ]
+  },
+  "golden-cut-tk-2516": {
+    "name": "Golden Cut TK 2516",
+    "summary": "Tăierea textilelor într-un singur strat, cu fixare prin vacuum.",
+    "highlights": [
+      "250 × 160 cm",
+      "până la 1800 mm/s"
+    ],
+    "description": "Mașină automată pentru tăiere, frezare, trasare și marcare a materialelor flexibile. Materialul este fixat prin vacuum, iar mașina funcționează cu servomotoare și reductoare de precizie.",
+    "specs": [
+      [
+        "Suprafață de lucru (lungime × lățime)",
+        "250 × 160 cm"
+      ],
+      [
+        "Viteză de tăiere (vectorială)",
+        "până la 1800 mm/s"
+      ],
+      [
+        "Viteză de trasare",
+        "95 m²/h"
+      ],
+      [
+        "Perforare",
+        "6 găuri pe secundă"
+      ],
+      [
+        "Înălțimea de lucru a sculei",
+        "50 mm (altele la cerere)"
+      ],
+      [
+        "Rezoluție",
+        "0,1 mm"
+      ],
+      [
+        "Alimentare",
+        "110 V / 220 V, 50–60 Hz"
+      ],
+      [
+        "Puterea sculei de tăiere",
+        "până la 1,5 kW"
+      ],
+      [
+        "Sistem de vacuum",
+        "7,5 kW sau 9,5 kW, la alegere"
+      ],
+      [
+        "Temperatură de lucru",
+        "10–45 °C"
+      ],
+      [
+        "Comandă și conectare",
+        "Windows · Ethernet / Wi-Fi"
+      ],
+      [
+        "Format fișier",
+        "HPGL"
+      ],
+      [
+        "Acționare",
+        "Servomotoare și reductoare planetare"
+      ],
+      [
+        "Siguranță",
+        "Senzor „cortină de lumină”"
+      ]
+    ],
+    "features": [
+      "Scule: cuțit oscilant, cuțit rotativ pentru perforare, cuțit drept tangențial, freză, sculă de trasare",
+      "În set: modul de tăiere, modul de trasare, aparat de perforare, aparat de marcare cu crestături, bandă colectoare",
+      "Senzori optici: tehnologie anti-vibrații pentru margini netede și precise",
+      "Diagnosticare inteligentă: detectează defecțiunile și permite o intervenție rapidă",
+      "Zonă de lucru practică: pat plat cu paleți, zonă de depozitare și de colectare a materialului",
+      "Montaj și instruire: montaj la fața locului și posibilitate de instruire online"
+    ],
+    "videoTitles": [
+      "TK 2516 în funcțiune – 1",
+      "TK 2516 în funcțiune – 2",
+      "TK 2516 în funcțiune – 3",
+      "TK 2516 în funcțiune – 4"
+    ]
+  },
+  "tk-mkt-2516-2520": {
+    "name": "TK MKT 2516 · 2518 · 2520",
+    "summary": "Tăierea cartonului, PVC-ului moale, fibrei și a materialelor în foi.",
+    "highlights": [
+      "250×160 – 250×200 cm",
+      "70–120 cm/s"
+    ],
+    "specs": [
+      [
+        "Suprafață de lucru",
+        "250×160 · 250×180 · 250×200 cm"
+      ],
+      [
+        "Viteză de tăiere",
+        "70–120 cm/s"
+      ],
+      [
+        "Grosimea materialului",
+        "0,5–5 mm"
+      ],
+      [
+        "Cap de tăiere",
+        "CNC vibrant de mare viteză"
+      ],
+      [
+        "Acționare",
+        "Servo Panasonic"
+      ],
+      [
+        "Precizie",
+        "0,07 mm"
+      ],
+      [
+        "Formate",
+        "HPGL, GPGL"
+      ],
+      [
+        "Fixare",
+        "Vacuum, motor 5,5 kW"
+      ]
+    ]
+  },
+  "golden-cut-tk-2516-new": {
+    "name": "Golden Cut TK 2516 New",
+    "summary": "Versiune nouă, cu sistem îmbunătățit de alimentare cu vacuum.",
+    "highlights": [
+      "Până la 24 h de funcționare continuă"
+    ]
+  },
+  "golden-cut-leather-1625": {
+    "name": "Golden Cut Leather 1625",
+    "summary": "Tăierea pielii naturale, a țesăturilor și a materialelor compozite.",
+    "highlights": [
+      "Senzori optici"
+    ]
+  },
+  "ck9-1670": {
+    "name": "ÇK9-1670",
+    "summary": "Mașină cu două capete pentru industria încălțămintei și a accesoriilor.",
+    "highlights": [
+      "1600 × 1600 mm",
+      "până la 1000 mm/s"
+    ]
+  },
+  "golden-cut-sponge-2516": {
+    "name": "Golden Cut Sponge 2516",
+    "summary": "Mașină CNC pentru tăierea buretelui, cu cuțite și servomotoare.",
+    "highlights": [
+      "160 × 250 × 16 cm"
+    ]
+  },
+  "golden-cut-ck-2025": {
+    "name": "Golden Cut CK 2025",
+    "summary": "Mașină automată de tăiere multistrat pentru țesături și materiale compozite.",
+    "highlights": [
+      "grosime până la 70 mm",
+      "până la 80 m/min"
+    ],
+    "specs": [
+      [
+        "Modele",
+        "KP-X1725 · X2025 · X2325 · X1733 · X2033 · X2333"
+      ],
+      [
+        "Grosime de tăiere",
+        "până la 70 mm (vacuum)"
+      ],
+      [
+        "Viteză de procesare",
+        "până la 80 m/min"
+      ],
+      [
+        "Viteză de tăiere",
+        "6–12 m/min"
+      ],
+      [
+        "Precizie",
+        "≤ ±1 mm"
+      ],
+      [
+        "Putere",
+        "16–25 kW"
+      ],
+      [
+        "Software",
+        "KP-ACS"
+      ],
+      [
+        "Alimentare",
+        "AC 380 V / 50 Hz"
+      ],
+      [
+        "Greutate",
+        "2500–3600 kg"
+      ]
+    ],
+    "features": [
+      "Capete de tăiere rapide, până la 1200 mm/s",
+      "Poziționare laser de 0,1 mm",
+      "Tăiere, perforare, gravare, pliere",
+      "Transportor automat",
+      "Senzori cu infraroșu anti-coliziune"
+    ]
+  },
+  "strip-cutting-machine": {
+    "name": "Mașină de tăiat benzi",
+    "summary": "Până la 255 cm, ecran LCD, ascuțire automată.",
+    "highlights": [
+      "±0,1 mm"
+    ]
+  },
+  "fusing-ironing-press": {
+    "name": "Presă de lipire și călcat",
+    "summary": "TYK-M-20 / 40 / 60 cu sistem pneumatic.",
+    "highlights": [
+      "3–5 kW",
+      "380 V"
+    ]
+  },
+  "pneumatic-saw-dc-900b": {
+    "name": "Fierăstrău pneumatic DC 900-B",
+    "summary": "Fierăstrău cu bandă, cu reglarea vitezei.",
+    "highlights": [
+      "Pneumatic"
+    ]
+  },
+  "piping-strip-cutter": {
+    "name": "Mașină de tăiat benzi pentru paspoal",
+    "summary": "Afișaj digital și driver protejat.",
+    "highlights": [
+      "Tăietură de calitate"
+    ]
+  },
+  "snap-machine-km-400": {
+    "name": "Mașină de capse KM 400",
+    "summary": "Nasturi, nituri, capse și închizători.",
+    "highlights": [
+      "Electrică"
+    ]
+  },
+  "dante-smart-hp45": {
+    "name": "Dante Smart HP45",
+    "summary": "Plotter cu jet de cerneală pentru tipare, 4 cartușe HP45.",
+    "highlights": [
+      "200–220 cm",
+      "200 m²/h"
+    ],
+    "specs": [
+      [
+        "Lățime de lucru",
+        "200–220 cm"
+      ],
+      [
+        "Cartușe",
+        "4 × HP45"
+      ],
+      [
+        "Viteză",
+        "200 m²/h"
+      ],
+      [
+        "Formate",
+        "HPGL, PLT"
+      ]
+    ]
+  },
+  "dante-smart-hp11": {
+    "name": "Dante Smart HP11",
+    "summary": "Plotter cu afișaj digital și conexiune la rețea.",
+    "highlights": [
+      "200 m²/h",
+      "HPGL, PLT"
+    ]
+  },
+  "dante-icon-hp11": {
+    "name": "Dante Icon HP11",
+    "summary": "Două role de hârtie, tăiere automată.",
+    "highlights": [
+      "200 m²/h",
+      "Două role"
+    ]
+  },
+  "cardboard-pattern-cutter": {
+    "name": "Mașină de tăiat tipare din carton",
+    "summary": "Tăierea șabloanelor din carton.",
+    "highlights": [
+      "Carton"
+    ]
+  },
+  "automatic-spreading-machine": {
+    "name": "Mașină automată de întins țesătura",
+    "summary": "Servomotor, lungime și număr de straturi programabile.",
+    "highlights": [
+      "160–240 cm",
+      "până la 105 m/min"
+    ],
+    "specs": [
+      [
+        "Diametrul rolei",
+        "până la 50 cm"
+      ],
+      [
+        "Greutatea rolei",
+        "până la 250 kg"
+      ],
+      [
+        "Înălțimea de întindere",
+        "25 cm"
+      ],
+      [
+        "Lățimea de întindere",
+        "160–240 cm"
+      ],
+      [
+        "Viteză",
+        "până la 105 m/min"
+      ],
+      [
+        "Greutatea mașinii",
+        "350 kg"
+      ],
+      [
+        "Alimentare",
+        "220 V, 50 Hz, 3,5 kW"
+      ]
+    ]
+  },
+  "spreading-single-operator": {
+    "name": "Întindere pentru un singur operator",
+    "summary": "Potrivită pentru țesături obișnuite, cu comandă manuală.",
+    "highlights": [
+      "Un singur operator"
+    ]
+  },
+  "em2-knit-inspection": {
+    "name": "EM2 · control tricot",
+    "summary": "Rulare fără tensionare, iluminat special.",
+    "highlights": [
+      "Fotocelulă"
+    ]
+  },
+  "em12-woven-inspection": {
+    "name": "EM12 · control țesătură",
+    "summary": "Măsurare cu precizie de 0,2%, ecran înclinat la 55°.",
+    "highlights": [
+      "0–60 m/min",
+      "2400 mm"
+    ],
+    "specs": [
+      [
+        "Viteză",
+        "0–60 m/min"
+      ],
+      [
+        "Lățime",
+        "2400 mm"
+      ],
+      [
+        "Diametrul rolei",
+        "până la 450 mm"
+      ],
+      [
+        "Greutatea rolei",
+        "până la 150 kg"
+      ],
+      [
+        "Alimentare",
+        "1,5 kW / 380 V"
+      ]
+    ]
+  },
+  "fabric-shaking-machine": {
+    "name": "Mașină de scuturat țesătura",
+    "summary": "Scuturarea și relaxarea rolelor de țesătură întinse.",
+    "highlights": [
+      "0–60 m/min",
+      "1800 mm"
+    ],
+    "specs": [
+      [
+        "Viteză",
+        "0–60 m/min"
+      ],
+      [
+        "Diametrul rolei",
+        "până la 500 mm"
+      ],
+      [
+        "Lățimea țesăturii",
+        "1800 mm"
+      ],
+      [
+        "Alimentare",
+        "220 V, 3,8 kW"
+      ]
+    ]
+  },
+  "designcad": {
+    "name": "DesignCad",
+    "summary": "Construcția, gradarea și așezarea tiparelor. Economie de aproximativ 9% de țesătură.",
+    "highlights": [
+      "Windows",
+      "Schimb DXF"
+    ]
+  },
+  "sewing-machines": {
+    "name": "Mașini de cusut",
+    "summary": "Mașini cu cusătură dreaptă, de bordurat, cu două ace, pentru butoniere, nasturi și overlock.",
+    "highlights": [
+      "Servomotor"
+    ]
+  },
+  "wire-baskets": {
+    "name": "Coșuri din sârmă",
+    "summary": "Execuție la dimensiune.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "metal-boxes": {
+    "name": "Cutii metalice",
+    "summary": "Tablă, execuție la dimensiune.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "textile-equipment": {
+    "name": "Scări și umerașe",
+    "summary": "Echipamente textile.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "hanging-systems": {
+    "name": "Sisteme suspendate",
+    "summary": "Pentru confecții și depozite.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "racking": {
+    "name": "Rafturi de depozit",
+    "summary": "Rafturi la dimensiune.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "tables-and-stands": {
+    "name": "Mese și suporturi",
+    "summary": "Mese de întins, mese pentru mașini și suporturi.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "sewing-lines": {
+    "name": "Linii de cusut",
+    "summary": "Linii complete pentru cusut.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "quality-control": {
+    "name": "Controlul calității",
+    "summary": "Cabină de lumină și mese de control.",
+    "highlights": [
+      "Iluminat de sus"
+    ]
+  },
+  "transport-trolleys": {
+    "name": "Cărucioare de transport",
+    "summary": "Diverse dimensiuni și modele.",
+    "highlights": [
+      "La comandă"
+    ]
+  },
+  "motors-pls-108": {
+    "name": "Motoare PLS-108",
+    "summary": "Cuțite verticale de 5″, 8″ și 10″.",
+    "highlights": [
+      "470–550 W"
+    ]
+  },
+  "alfa-sponge-240-cnc": {
+    "name": "Alfa Sponge 240 CNC",
+    "summary": "Mașină CNC pentru tăierea spumei, cu cuțit vibrant și rotirea mesei la 0–90–180–270°.",
+    "highlights": [
+      "Fotografie → program",
+      "Industrie 4.0"
+    ]
+  },
+  "alfa-ad-600-rotary": {
+    "name": "AD-600 · masă rotativă",
+    "summary": "Tăierea orizontală a blocurilor în straturi, cu masă rotativă cu vacuum.",
+    "highlights": [
+      "Precizie ±0,5 mm",
+      "5 programe"
+    ]
+  },
+  "alfa-auto-vertical": {
+    "name": "Mașină verticală automată",
+    "summary": "Acționare servo, ecran tactil, PLC cu 5 programe și 5 dimensiuni într-un singur bloc.",
+    "highlights": [
+      "Tăiere bidirecțională",
+      "Ascuțire automată"
+    ]
+  },
+  "alfa-semi-vertical": {
+    "name": "Mașină verticală semiautomată",
+    "summary": "Motor pas cu pas, ecran tactil, PLC și 3 dimensiuni într-un singur bloc.",
+    "highlights": [
+      "Încărcare manuală"
+    ]
+  },
+  "alfa-auto-manual-vertical": {
+    "name": "Mașină verticală automată / manuală",
+    "summary": "Tăiere bidirecțională, ascuțire cu două motoare, masă de sprijin motorizată sau manuală.",
+    "highlights": [
+      "Indicator analogic"
+    ]
+  },
+  "alfa-auto-horizontal": {
+    "name": "Mașină orizontală automată",
+    "summary": "Zonă de lucru 2000 × 2200 × 6000 mm, unghiul cuțitului până la 10°, 3 dimensiuni într-un singur bloc.",
+    "highlights": [
+      "Masă 240 × 180 cm",
+      "Servo, PLC"
+    ],
+    "specs": [
+      [
+        "Zonă de lucru",
+        "2000 × 2200 × 6000 mm"
+      ],
+      [
+        "Masă",
+        "240 × 180 cm"
+      ],
+      [
+        "Unghiul cuțitului",
+        "automat, până la 10°"
+      ],
+      [
+        "Bloc",
+        "3 dimensiuni într-un singur bloc"
+      ],
+      [
+        "Vacuum",
+        "opțional"
+      ]
+    ]
+  }
+}

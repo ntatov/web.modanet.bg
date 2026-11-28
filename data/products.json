@@ -1,0 +1,480 @@
+[
+  {
+    "id": "golden-cut-tk-2316",
+    "slug": "golden-cut-tk-2316",
+    "order": 1,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [
+      "golden-cut-tk-2316.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "golden-cut-tk-2516",
+    "slug": "golden-cut-tk-2516",
+    "order": 2,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [
+      "golden-cut-tk-2516.jpg"
+    ],
+    "hasPhoto": true,
+    "videos": [
+      "2nUQBJcDWCk",
+      "B_s9avMfsqc",
+      "7bXz0ynemaQ",
+      "-qtFCEWoWHY"
+    ]
+  },
+  {
+    "id": "tk-mkt-2516-2520",
+    "slug": "tk-mkt-2516-2520",
+    "order": 3,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [
+      "tk-mkt-2516-2520.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "golden-cut-tk-2516-new",
+    "slug": "golden-cut-tk-2516-new",
+    "order": 4,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [],
+    "hasPhoto": false
+  },
+  {
+    "id": "golden-cut-leather-1625",
+    "slug": "golden-cut-leather-1625",
+    "order": 5,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [],
+    "hasPhoto": false
+  },
+  {
+    "id": "ck9-1670",
+    "slug": "ck9-1670",
+    "order": 6,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [],
+    "hasPhoto": false
+  },
+  {
+    "id": "golden-cut-sponge-2516",
+    "slug": "golden-cut-sponge-2516",
+    "order": 7,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-1",
+    "partner": "altin",
+    "images": [],
+    "hasPhoto": false
+  },
+  {
+    "id": "golden-cut-ck-2025",
+    "slug": "golden-cut-ck-2025",
+    "order": 8,
+    "category": "cnc-cutting",
+    "subcategory": "cnc-cutting-2",
+    "partner": "altin",
+    "images": [
+      "golden-cut-ck-2025.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "strip-cutting-machine",
+    "slug": "strip-cutting-machine",
+    "order": 9,
+    "category": "special-cutting",
+    "subcategory": "special-cutting-1",
+    "partner": "altin",
+    "images": [
+      "strip-cutting-machine.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "fusing-ironing-press",
+    "slug": "fusing-ironing-press",
+    "order": 10,
+    "category": "special-cutting",
+    "subcategory": "special-cutting-1",
+    "partner": "altin",
+    "images": [
+      "fusing-ironing-press.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "pneumatic-saw-dc-900b",
+    "slug": "pneumatic-saw-dc-900b",
+    "order": 11,
+    "category": "special-cutting",
+    "subcategory": "special-cutting-1",
+    "partner": "altin",
+    "images": [
+      "pneumatic-saw-dc-900b.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "piping-strip-cutter",
+    "slug": "piping-strip-cutter",
+    "order": 12,
+    "category": "special-cutting",
+    "subcategory": "special-cutting-1",
+    "partner": "altin",
+    "images": [
+      "piping-strip-cutter.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "snap-machine-km-400",
+    "slug": "snap-machine-km-400",
+    "order": 13,
+    "category": "special-cutting",
+    "subcategory": "special-cutting-1",
+    "partner": "altin",
+    "images": [
+      "snap-machine-km-400.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "dante-smart-hp45",
+    "slug": "dante-smart-hp45",
+    "order": 14,
+    "category": "plotters",
+    "subcategory": "plotters-1",
+    "partner": "altin",
+    "images": [
+      "dante-smart-hp45.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "dante-smart-hp11",
+    "slug": "dante-smart-hp11",
+    "order": 15,
+    "category": "plotters",
+    "subcategory": "plotters-1",
+    "partner": "altin",
+    "images": [
+      "dante-smart-hp11.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "dante-icon-hp11",
+    "slug": "dante-icon-hp11",
+    "order": 16,
+    "category": "plotters",
+    "subcategory": "plotters-1",
+    "partner": "altin",
+    "images": [
+      "dante-icon-hp11.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "cardboard-pattern-cutter",
+    "slug": "cardboard-pattern-cutter",
+    "order": 17,
+    "category": "plotters",
+    "subcategory": "plotters-1",
+    "partner": "altin",
+    "images": [
+      "cardboard-pattern-cutter.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "automatic-spreading-machine",
+    "slug": "automatic-spreading-machine",
+    "order": 18,
+    "category": "spreading-inspection",
+    "subcategory": "spreading-inspection-1",
+    "partner": "altin",
+    "images": [
+      "automatic-spreading-machine.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "spreading-single-operator",
+    "slug": "spreading-single-operator",
+    "order": 19,
+    "category": "spreading-inspection",
+    "subcategory": "spreading-inspection-1",
+    "partner": "altin",
+    "images": [
+      "spreading-single-operator.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "em2-knit-inspection",
+    "slug": "em2-knit-inspection",
+    "order": 20,
+    "category": "spreading-inspection",
+    "subcategory": "spreading-inspection-2",
+    "partner": "altin",
+    "images": [
+      "em2-knit-inspection.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "em12-woven-inspection",
+    "slug": "em12-woven-inspection",
+    "order": 21,
+    "category": "spreading-inspection",
+    "subcategory": "spreading-inspection-2",
+    "partner": "altin",
+    "images": [
+      "em12-woven-inspection.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "fabric-shaking-machine",
+    "slug": "fabric-shaking-machine",
+    "order": 22,
+    "category": "spreading-inspection",
+    "subcategory": "spreading-inspection-2",
+    "partner": "altin",
+    "images": [
+      "fabric-shaking-machine.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "designcad",
+    "slug": "designcad",
+    "order": 23,
+    "category": "design-cad",
+    "subcategory": "design-cad-1",
+    "partner": "altin",
+    "images": [
+      "designcad.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "sewing-machines",
+    "slug": "sewing-machines",
+    "order": 24,
+    "category": "sewing",
+    "subcategory": "sewing-1",
+    "partner": "altin",
+    "images": [
+      "sewing-machines.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "wire-baskets",
+    "slug": "wire-baskets",
+    "order": 25,
+    "category": "garment-equipment",
+    "subcategory": "garment-equipment-1",
+    "partner": "altin",
+    "images": [
+      "wire-baskets.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "metal-boxes",
+    "slug": "metal-boxes",
+    "order": 26,
+    "category": "garment-equipment",
+    "subcategory": "garment-equipment-1",
+    "partner": "altin",
+    "images": [
+      "metal-boxes.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "textile-equipment",
+    "slug": "textile-equipment",
+    "order": 27,
+    "category": "garment-equipment",
+    "subcategory": "garment-equipment-1",
+    "partner": "altin",
+    "images": [
+      "textile-equipment.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "hanging-systems",
+    "slug": "hanging-systems",
+    "order": 28,
+    "category": "garment-equipment",
+    "subcategory": "garment-equipment-1",
+    "partner": "altin",
+    "images": [
+      "hanging-systems.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "racking",
+    "slug": "racking",
+    "order": 29,
+    "category": "garment-equipment",
+    "subcategory": "garment-equipment-1",
+    "partner": "altin",
+    "images": [
+      "racking.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "tables-and-stands",
+    "slug": "tables-and-stands",
+    "order": 30,
+    "category": "tables-qc",
+    "subcategory": "tables-qc-1",
+    "partner": "altin",
+    "images": [
+      "tables-and-stands.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "sewing-lines",
+    "slug": "sewing-lines",
+    "order": 31,
+    "category": "tables-qc",
+    "subcategory": "tables-qc-1",
+    "partner": "altin",
+    "images": [
+      "sewing-lines.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "quality-control",
+    "slug": "quality-control",
+    "order": 32,
+    "category": "tables-qc",
+    "subcategory": "tables-qc-2",
+    "partner": "altin",
+    "images": [
+      "quality-control.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "transport-trolleys",
+    "slug": "transport-trolleys",
+    "order": 33,
+    "category": "tables-qc",
+    "subcategory": "tables-qc-2",
+    "partner": "altin",
+    "images": [
+      "transport-trolleys.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "motors-pls-108",
+    "slug": "motors-pls-108",
+    "order": 34,
+    "category": "tables-qc",
+    "subcategory": "tables-qc-2",
+    "partner": "altin",
+    "images": [
+      "motors-pls-108.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-sponge-240-cnc",
+    "slug": "alfa-sponge-240-cnc",
+    "order": 35,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-1",
+    "partner": "alfa",
+    "images": [
+      "alfa-sponge-240-cnc.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-ad-600-rotary",
+    "slug": "alfa-ad-600-rotary",
+    "order": 36,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-1",
+    "partner": "alfa",
+    "images": [
+      "alfa-ad-600-rotary.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-auto-vertical",
+    "slug": "alfa-auto-vertical",
+    "order": 37,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-2",
+    "partner": "alfa",
+    "images": [
+      "alfa-auto-vertical.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-semi-vertical",
+    "slug": "alfa-semi-vertical",
+    "order": 38,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-2",
+    "partner": "alfa",
+    "images": [
+      "alfa-semi-vertical.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-auto-manual-vertical",
+    "slug": "alfa-auto-manual-vertical",
+    "order": 39,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-2",
+    "partner": "alfa",
+    "images": [
+      "alfa-auto-manual-vertical.jpg"
+    ],
+    "hasPhoto": true
+  },
+  {
+    "id": "alfa-auto-horizontal",
+    "slug": "alfa-auto-horizontal",
+    "order": 40,
+    "category": "foam-cutting",
+    "subcategory": "foam-cutting-3",
+    "partner": "alfa",
+    "images": [
+      "alfa-auto-horizontal.jpg"
+    ],
+    "hasPhoto": true
+  }
+]

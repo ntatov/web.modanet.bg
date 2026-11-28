@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "cnc-cutting": "Tăiere CNC",
+    "special-cutting": "Tăiere și presare specializată",
+    "plotters": "Plottere",
+    "spreading-inspection": "Întindere, control și scuturare",
+    "design-cad": "Design CAD",
+    "sewing": "Mașini de cusut",
+    "garment-equipment": "Echipamente pentru confecții",
+    "tables-qc": "Mese, suporturi și controlul calității",
+    "foam-cutting": "Mașini pentru tăierea spumei · Alfa Makine"
+  },
+  "subcategories": {
+    "cnc-cutting-1": "Un singur strat",
+    "cnc-cutting-2": "Multistrat",
+    "special-cutting-1": "Benzi, prese, fierăstrău",
+    "plotters-1": "Dante",
+    "spreading-inspection-1": "Întindere",
+    "spreading-inspection-2": "Control și scuturare",
+    "design-cad-1": "Software",
+    "sewing-1": "Mașini industriale",
+    "garment-equipment-1": "Coșuri, suporturi, rafturi",
+    "tables-qc-1": "Posturi de lucru",
+    "tables-qc-2": "Control și logistică",
+    "foam-cutting-1": "CNC și rotative",
+    "foam-cutting-2": "Verticale",
+    "foam-cutting-3": "Orizontale"
+  }
+}

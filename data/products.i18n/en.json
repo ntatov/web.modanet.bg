@@ -1,0 +1,614 @@
+{
+  "golden-cut-tk-2316": {
+    "name": "Golden Cut TK 2316",
+    "summary": "Single-layer automatic machine for cutting fabrics and composites.",
+    "highlights": [
+      "160×160 – 230×180 cm",
+      "up to 1500 mm/s"
+    ],
+    "specs": [
+      [
+        "Models / working area",
+        "1616V 160×160 · 1618V 160×180 · 1620V 160×200 · 1622V 160×220 · 2316V 230×160 · 2318V 230×180 cm"
+      ],
+      [
+        "Cutting speed",
+        "up to 1500 mm/s"
+      ],
+      [
+        "Punching",
+        "6 holes/s"
+      ],
+      [
+        "Tool height",
+        "50 mm"
+      ],
+      [
+        "Accuracy",
+        "0.1 mm"
+      ],
+      [
+        "Plotting speed",
+        "95 m²/h"
+      ],
+      [
+        "File format",
+        "HPGL"
+      ],
+      [
+        "Interface",
+        "Ethernet / Wi-Fi"
+      ],
+      [
+        "Material hold-down",
+        "Vacuum"
+      ],
+      [
+        "Power supply",
+        "110/220 V, 50–60 Hz"
+      ],
+      [
+        "Safety",
+        "Light curtain"
+      ]
+    ],
+    "features": [
+      "Solid industrial construction",
+      "New vacuum system with constant suction",
+      "Runs 24 hours a day",
+      "Multifunctional cutting heads",
+      "Low noise level, easy tool change"
+    ]
+  },
+  "golden-cut-tk-2516": {
+    "name": "Golden Cut TK 2516",
+    "summary": "Single-layer textile cutting with vacuum hold-down.",
+    "highlights": [
+      "250 × 160 cm",
+      "up to 1800 mm/s"
+    ],
+    "description": "Automatic machine for cutting, milling, drawing and marking flexible materials. The material is held by vacuum, and the machine runs on servo motors and precision gearboxes.",
+    "specs": [
+      [
+        "Working area (length × width)",
+        "250 × 160 cm"
+      ],
+      [
+        "Cutting speed (vector)",
+        "up to 1800 mm/s"
+      ],
+      [
+        "Plotting speed",
+        "95 m²/h"
+      ],
+      [
+        "Punching",
+        "6 holes per second"
+      ],
+      [
+        "Tool working height",
+        "50 mm (others on request)"
+      ],
+      [
+        "Resolution",
+        "0.1 mm"
+      ],
+      [
+        "Power supply",
+        "110 V / 220 V, 50–60 Hz"
+      ],
+      [
+        "Cutting tool power",
+        "up to 1.5 kW"
+      ],
+      [
+        "Vacuum system",
+        "7.5 kW or 9.5 kW, optional"
+      ],
+      [
+        "Operating temperature",
+        "10–45 °C"
+      ],
+      [
+        "Control and connectivity",
+        "Windows · Ethernet / Wi-Fi"
+      ],
+      [
+        "File format",
+        "HPGL"
+      ],
+      [
+        "Drive",
+        "Servo motors and planetary gearboxes"
+      ],
+      [
+        "Safety",
+        "“Light curtain” sensor"
+      ]
+    ],
+    "features": [
+      "Tools: oscillating knife, rotary punching knife, tangential straight knife, milling cutter, drawing tool",
+      "Included: cutting module, drawing module, hole punching unit, notch marking unit, collecting conveyor belt",
+      "Optical sensors: anti-vibration technology for smooth, accurate edges",
+      "Intelligent diagnostics: detects faults and allows a quick response",
+      "Practical work area: flat bed with pallets, a storage zone and a material collection zone",
+      "Installation and training: on-site installation and online training available"
+    ],
+    "videoTitles": [
+      "TK 2516 at work – 1",
+      "TK 2516 at work – 2",
+      "TK 2516 at work – 3",
+      "TK 2516 at work – 4"
+    ]
+  },
+  "tk-mkt-2516-2520": {
+    "name": "TK MKT 2516 · 2518 · 2520",
+    "summary": "Cutting cardboard, soft PVC, fibre and sheet materials.",
+    "highlights": [
+      "250×160 – 250×200 cm",
+      "70–120 cm/s"
+    ],
+    "specs": [
+      [
+        "Working area",
+        "250×160 · 250×180 · 250×200 cm"
+      ],
+      [
+        "Cutting speed",
+        "70–120 cm/s"
+      ],
+      [
+        "Material thickness",
+        "0.5–5 mm"
+      ],
+      [
+        "Cutting head",
+        "High-speed vibrating CNC"
+      ],
+      [
+        "Drive",
+        "Panasonic servo"
+      ],
+      [
+        "Accuracy",
+        "0.07 mm"
+      ],
+      [
+        "Formats",
+        "HPGL, GPGL"
+      ],
+      [
+        "Hold-down",
+        "Vacuum, 5.5 kW motor"
+      ]
+    ]
+  },
+  "golden-cut-tk-2516-new": {
+    "name": "Golden Cut TK 2516 New",
+    "summary": "New version with an improved vacuum supply system.",
+    "highlights": [
+      "Up to 24 h of continuous operation"
+    ]
+  },
+  "golden-cut-leather-1625": {
+    "name": "Golden Cut Leather 1625",
+    "summary": "Cutting natural leather, fabric and composite materials.",
+    "highlights": [
+      "Optical sensors"
+    ]
+  },
+  "ck9-1670": {
+    "name": "ÇK9-1670",
+    "summary": "Two-head machine for the footwear and accessories industry.",
+    "highlights": [
+      "1600 × 1600 mm",
+      "up to 1000 mm/s"
+    ]
+  },
+  "golden-cut-sponge-2516": {
+    "name": "Golden Cut Sponge 2516",
+    "summary": "CNC machine for cutting sponge with knives and servo motors.",
+    "highlights": [
+      "160 × 250 × 16 cm"
+    ]
+  },
+  "golden-cut-ck-2025": {
+    "name": "Golden Cut CK 2025",
+    "summary": "Multi-layer automatic machine for cutting fabrics and composites.",
+    "highlights": [
+      "up to 70 mm thickness",
+      "up to 80 m/min"
+    ],
+    "specs": [
+      [
+        "Models",
+        "KP-X1725 · X2025 · X2325 · X1733 · X2033 · X2333"
+      ],
+      [
+        "Cutting thickness",
+        "up to 70 mm (vacuum)"
+      ],
+      [
+        "Processing speed",
+        "up to 80 m/min"
+      ],
+      [
+        "Cutting speed",
+        "6–12 m/min"
+      ],
+      [
+        "Accuracy",
+        "≤ ±1 mm"
+      ],
+      [
+        "Power",
+        "16–25 kW"
+      ],
+      [
+        "Software",
+        "KP-ACS"
+      ],
+      [
+        "Power supply",
+        "AC 380 V / 50 Hz"
+      ],
+      [
+        "Weight",
+        "2500–3600 kg"
+      ]
+    ],
+    "features": [
+      "Fast cutting heads up to 1200 mm/s",
+      "Laser positioning to 0.1 mm",
+      "Cutting, punching, engraving, folding",
+      "Automatic conveyor",
+      "Infrared anti-collision sensors"
+    ]
+  },
+  "strip-cutting-machine": {
+    "name": "Strip cutting machine",
+    "summary": "Up to 255 cm, LCD screen, automatic sharpening.",
+    "highlights": [
+      "±0.1 mm"
+    ]
+  },
+  "fusing-ironing-press": {
+    "name": "Fusing and ironing press",
+    "summary": "TYK-M-20 / 40 / 60 with a pneumatic system.",
+    "highlights": [
+      "3–5 kW",
+      "380 V"
+    ]
+  },
+  "pneumatic-saw-dc-900b": {
+    "name": "Pneumatic saw DC 900-B",
+    "summary": "Band saw with speed control.",
+    "highlights": [
+      "Pneumatic"
+    ]
+  },
+  "piping-strip-cutter": {
+    "name": "Piping strip cutting machine",
+    "summary": "Digital display and protected driver.",
+    "highlights": [
+      "Quality cut"
+    ]
+  },
+  "snap-machine-km-400": {
+    "name": "Snap fastener machine KM 400",
+    "summary": "Buttons, rivets, snaps and fasteners.",
+    "highlights": [
+      "Electric"
+    ]
+  },
+  "dante-smart-hp45": {
+    "name": "Dante Smart HP45",
+    "summary": "Inkjet plotter for patterns, 4 HP45 cartridges.",
+    "highlights": [
+      "200–220 cm",
+      "200 m²/h"
+    ],
+    "specs": [
+      [
+        "Working width",
+        "200–220 cm"
+      ],
+      [
+        "Cartridges",
+        "4 × HP45"
+      ],
+      [
+        "Speed",
+        "200 m²/h"
+      ],
+      [
+        "Formats",
+        "HPGL, PLT"
+      ]
+    ]
+  },
+  "dante-smart-hp11": {
+    "name": "Dante Smart HP11",
+    "summary": "Plotter with a digital display and network connection.",
+    "highlights": [
+      "200 m²/h",
+      "HPGL, PLT"
+    ]
+  },
+  "dante-icon-hp11": {
+    "name": "Dante Icon HP11",
+    "summary": "Two paper rolls, automatic cutting.",
+    "highlights": [
+      "200 m²/h",
+      "Two rolls"
+    ]
+  },
+  "cardboard-pattern-cutter": {
+    "name": "Cardboard pattern cutting machine",
+    "summary": "Cutting cardboard templates.",
+    "highlights": [
+      "Cardboard"
+    ]
+  },
+  "automatic-spreading-machine": {
+    "name": "Automatic spreading machine",
+    "summary": "Servo motor, programmable length and number of layers.",
+    "highlights": [
+      "160–240 cm",
+      "up to 105 m/min"
+    ],
+    "specs": [
+      [
+        "Roll diameter",
+        "up to 50 cm"
+      ],
+      [
+        "Roll weight",
+        "up to 250 kg"
+      ],
+      [
+        "Spreading height",
+        "25 cm"
+      ],
+      [
+        "Spreading width",
+        "160–240 cm"
+      ],
+      [
+        "Speed",
+        "up to 105 m/min"
+      ],
+      [
+        "Machine weight",
+        "350 kg"
+      ],
+      [
+        "Power supply",
+        "220 V, 50 Hz, 3.5 kW"
+      ]
+    ]
+  },
+  "spreading-single-operator": {
+    "name": "Single-operator spreading",
+    "summary": "Suitable for ordinary fabrics, with manual control.",
+    "highlights": [
+      "One operator"
+    ]
+  },
+  "em2-knit-inspection": {
+    "name": "EM2 · knit fabric inspection",
+    "summary": "Tension-free winding, special lighting.",
+    "highlights": [
+      "Photocell"
+    ]
+  },
+  "em12-woven-inspection": {
+    "name": "EM12 · woven fabric inspection",
+    "summary": "Measurement with 0.2% accuracy, screen tilted at 55°.",
+    "highlights": [
+      "0–60 m/min",
+      "2400 mm"
+    ],
+    "specs": [
+      [
+        "Speed",
+        "0–60 m/min"
+      ],
+      [
+        "Width",
+        "2400 mm"
+      ],
+      [
+        "Roll diameter",
+        "up to 450 mm"
+      ],
+      [
+        "Roll weight",
+        "up to 150 kg"
+      ],
+      [
+        "Power supply",
+        "1.5 kW / 380 V"
+      ]
+    ]
+  },
+  "fabric-shaking-machine": {
+    "name": "Fabric shaking machine",
+    "summary": "Shaking and relaxing of stretched fabric rolls.",
+    "highlights": [
+      "0–60 m/min",
+      "1800 mm"
+    ],
+    "specs": [
+      [
+        "Speed",
+        "0–60 m/min"
+      ],
+      [
+        "Roll diameter",
+        "up to 500 mm"
+      ],
+      [
+        "Fabric width",
+        "1800 mm"
+      ],
+      [
+        "Power supply",
+        "220 V, 3.8 kW"
+      ]
+    ]
+  },
+  "designcad": {
+    "name": "DesignCad",
+    "summary": "Pattern design, grading and nesting. About 9% fabric saving.",
+    "highlights": [
+      "Windows",
+      "DXF exchange"
+    ]
+  },
+  "sewing-machines": {
+    "name": "Sewing machines",
+    "summary": "Lockstitch, binding, two-needle, buttonhole, button and overlock machines.",
+    "highlights": [
+      "Servo motor"
+    ]
+  },
+  "wire-baskets": {
+    "name": "Wire baskets",
+    "summary": "Made to size.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "metal-boxes": {
+    "name": "Metal boxes",
+    "summary": "Sheet metal, made to size.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "textile-equipment": {
+    "name": "Stepladders and hangers",
+    "summary": "Textile equipment.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "hanging-systems": {
+    "name": "Hanging systems",
+    "summary": "For garment production and warehouses.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "racking": {
+    "name": "Warehouse racking",
+    "summary": "Racking made to size.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "tables-and-stands": {
+    "name": "Tables and stands",
+    "summary": "Spreading tables, machine tables and stands.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "sewing-lines": {
+    "name": "Sewing lines",
+    "summary": "Complete lines for sewing.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "quality-control": {
+    "name": "Quality control",
+    "summary": "Light booth and inspection tables.",
+    "highlights": [
+      "Overhead lighting"
+    ]
+  },
+  "transport-trolleys": {
+    "name": "Transport trolleys",
+    "summary": "Various sizes and models.",
+    "highlights": [
+      "Made to order"
+    ]
+  },
+  "motors-pls-108": {
+    "name": "PLS-108 motors",
+    "summary": "Vertical knives of 5″, 8″ and 10″.",
+    "highlights": [
+      "470–550 W"
+    ]
+  },
+  "alfa-sponge-240-cnc": {
+    "name": "Alfa Sponge 240 CNC",
+    "summary": "CNC foam cutting machine with a vibrating knife and table rotation of 0–90–180–270°.",
+    "highlights": [
+      "Photo → program",
+      "Industry 4.0"
+    ]
+  },
+  "alfa-ad-600-rotary": {
+    "name": "AD-600 · rotary table",
+    "summary": "Horizontal cutting of blocks into layers with a vacuum rotating table.",
+    "highlights": [
+      "Accuracy ±0.5 mm",
+      "5 programs"
+    ]
+  },
+  "alfa-auto-vertical": {
+    "name": "Automatic vertical cutter",
+    "summary": "Servo drive, touchscreen, PLC with 5 programs and 5 sizes in one block.",
+    "highlights": [
+      "Two-way cutting",
+      "Auto sharpening"
+    ]
+  },
+  "alfa-semi-vertical": {
+    "name": "Semi-automatic vertical cutter",
+    "summary": "Stepper motor, touchscreen, PLC and 3 sizes in one block.",
+    "highlights": [
+      "Manual loading"
+    ]
+  },
+  "alfa-auto-manual-vertical": {
+    "name": "Automatic / manual vertical cutter",
+    "summary": "Two-way cutting, dual-motor sharpening, support table with a motor or manual.",
+    "highlights": [
+      "Analog indicator"
+    ]
+  },
+  "alfa-auto-horizontal": {
+    "name": "Automatic horizontal cutter",
+    "summary": "Working zone 2000 × 2200 × 6000 mm, knife angle up to 10°, 3 sizes in one block.",
+    "highlights": [
+      "Table 240 × 180 cm",
+      "Servo, PLC"
+    ],
+    "specs": [
+      [
+        "Working zone",
+        "2000 × 2200 × 6000 mm"
+      ],
+      [
+        "Table",
+        "240 × 180 cm"
+      ],
+      [
+        "Knife angle",
+        "automatic, up to 10°"
+      ],
+      [
+        "Block",
+        "3 sizes in one block"
+      ],
+      [
+        "Vacuum",
+        "optional"
+      ]
+    ]
+  }
+}

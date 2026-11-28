@@ -1,0 +1,70 @@
+[
+  {
+    "id": "cnc-cutting",
+    "order": 1,
+    "subcategories": [
+      "cnc-cutting-1",
+      "cnc-cutting-2"
+    ]
+  },
+  {
+    "id": "special-cutting",
+    "order": 2,
+    "subcategories": [
+      "special-cutting-1"
+    ]
+  },
+  {
+    "id": "plotters",
+    "order": 3,
+    "subcategories": [
+      "plotters-1"
+    ]
+  },
+  {
+    "id": "spreading-inspection",
+    "order": 4,
+    "subcategories": [
+      "spreading-inspection-1",
+      "spreading-inspection-2"
+    ]
+  },
+  {
+    "id": "design-cad",
+    "order": 5,
+    "subcategories": [
+      "design-cad-1"
+    ]
+  },
+  {
+    "id": "sewing",
+    "order": 6,
+    "subcategories": [
+      "sewing-1"
+    ]
+  },
+  {
+    "id": "garment-equipment",
+    "order": 7,
+    "subcategories": [
+      "garment-equipment-1"
+    ]
+  },
+  {
+    "id": "tables-qc",
+    "order": 8,
+    "subcategories": [
+      "tables-qc-1",
+      "tables-qc-2"
+    ]
+  },
+  {
+    "id": "foam-cutting",
+    "order": 9,
+    "subcategories": [
+      "foam-cutting-1",
+      "foam-cutting-2",
+      "foam-cutting-3"
+    ]
+  }
+]

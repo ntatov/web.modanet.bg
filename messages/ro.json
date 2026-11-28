@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "siteName": "MODANET.BG",
+    "title": "MODANET.BG – mașini și sisteme de croit",
+    "description": "Oferim consultanță, livrăm, instalăm și instruim. Mașini de croit, plottere, echipamente de întindere și software pentru industria de confecții, mobilă și auto.",
+    "home": "MODANET.BG – acasă"
+  },
+  "nav": {
+    "label": "Navigare principală",
+    "machines": "Mașini",
+    "services": "Servicii",
+    "gallery": "Galerie",
+    "about": "Despre noi",
+    "portal": "Portal",
+    "contacts": "Contact",
+    "inquiry": "Solicitare",
+    "openMenu": "Deschide meniul",
+    "closeMenu": "Închide meniul"
+  },
+  "lang": {
+    "label": "Limba",
+    "names": {
+      "bg": "Български",
+      "en": "English",
+      "ro": "Română",
+      "sr": "Srpski",
+      "mk": "Македонски",
+      "sq": "Shqip"
+    }
+  },
+  "theme": {
+    "toggle": "Comută între tema luminoasă și cea întunecată",
+    "title": "Temă luminoasă / întunecată"
+  },
+  "contact": {
+    "hours": "Lun–Vin 9:00–17:00",
+    "city": "Sofia, Bulgaria"
+  },
+  "mail": {
+    "subject": "Solicitare de pe modanet.bg",
+    "product": "Solicitare: {name}"
+  },
+  "hero": {
+    "eyebrow": "Modernizare tehnologică din 2018",
+    "title": "Mașini și sisteme de croit pentru producția dvs.",
+    "text": "Oferim consultanță, livrăm, instalăm și instruim. Soluții adaptate nevoilor fiecărui client.",
+    "browse": "Vezi mașinile",
+    "inquiry": "Trimite o solicitare"
+  },
+  "home": {
+    "machinesTitle": "Mașini și sisteme",
+    "fullCatalog": "Întregul catalog →",
+    "learnMore": "Află mai multe →",
+    "selectedEyebrow": "Sistem de croit într-un singur strat",
+    "selectedText": "Mașină automată pentru tăierea textilelor într-un singur strat, cu fixarea materialului prin vacuum.",
+    "details": "Vezi detalii",
+    "quote": "Solicitare",
+    "inKit": "Date principale"
+  },
+  "videos": {
+    "title": "Mașinile în funcțiune",
+    "watch": "Vezi pe YouTube →",
+    "v1": {
+      "label": "Sistem de croit",
+      "title": "Sistem de croit CNC TK23"
+    },
+    "v2": {
+      "label": "Referință · Turcia",
+      "title": "İpek Mobilya"
+    },
+    "v3": {
+      "label": "Automatizare",
+      "title": "Sistem de întindere a țesăturii"
+    },
+    "v4": {
+      "label": "Cusut",
+      "title": "Dürkopp Adler – mașină de cusut cu un cap"
+    }
+  },
+  "services": {
+    "title": "Servicii",
+    "s1": {
+      "title": "Consultanță",
+      "text": "Analizăm nevoile și cerințele fiecărui proiect pentru a alege soluțiile potrivite."
+    },
+    "s2": {
+      "title": "Proiectare",
+      "text": "Creăm tehnologii optime, în funcție de obiectivele de afaceri și de modernizarea producției."
+    },
+    "s3": {
+      "title": "Vânzare și instalare",
+      "text": "Livrăm și instalăm mașini și tehnologii pentru o integrare fluidă și un proces sigur."
+    },
+    "s4": {
+      "title": "Instruire și suport",
+      "text": "Instruim echipa dvs. și oferim suport tehnic permanent."
+    }
+  },
+  "about": {
+    "title": "Despre noi",
+    "text": "MODANET.BG este partenerul dvs. pentru modernizare tehnologică. Din 2018 oferim soluții care susțin creșterea cu succes a afacerii.",
+    "t1": {
+      "year": "2018",
+      "title": "Începutul",
+      "text": "Am pornit MODANET.BG cu viziunea inovației și a calității în tehnologie."
+    },
+    "t2": {
+      "year": "2019",
+      "title": "Extindere",
+      "text": "Ne-am extins portofoliul și baza de clienți."
+    },
+    "t3": {
+      "year": "2020",
+      "title": "Echipa",
+      "text": "Am mărit echipa cu 30% și am păstrat nivelul serviciilor."
+    },
+    "t4": {
+      "year": "2022",
+      "title": "Calitate",
+      "text": "Am ridicat standardele produselor și serviciilor noastre."
+    },
+    "t5": {
+      "year": "2024",
+      "title": "Parteneriate",
+      "text": "Parteneriat cu Altın Makina Ltd, Turcia."
+    }
+  },
+  "portal": {
+    "title": "Portal",
+    "text": "Autentificare pentru clienți și parteneri.",
+    "enter": "Intră →",
+    "blogTitle": "Blog",
+    "blogText": "Noutăți, sfaturi și ghiduri despre mașini.",
+    "soon": "În curând"
+  },
+  "cta": {
+    "title": "Căutați o mașină? Spuneți-ne ce croiți.",
+    "text": "Trimiteți o solicitare și primiți răspuns în 24 de ore.",
+    "send": "Trimite o solicitare"
+  },
+  "footer": {
+    "machines": "Mașini",
+    "catalog": "Catalog",
+    "services": "Servicii",
+    "company": "Companie",
+    "about": "Despre noi",
+    "portal": "Portal",
+    "contacts": "Contact",
+    "rights": "© 2026 MODANET.BG SRL"
+  },
+  "partners": {
+    "altin": "Altın Makina",
+    "alfa": "Alfa Makine",
+    "official": "partener oficial",
+    "partner": "partener",
+    "label": "Producător"
+  },
+  "catalog": {
+    "title": "Mașini și sisteme",
+    "intro": "Echipamente de croit și pentru confecții de la Altın Makina (partener oficial) și Alfa Makine. Prețuri și condiții — la cerere.",
+    "categories": "Categorii",
+    "more": "Află mai multe →",
+    "download": "Descarcă catalogul (PDF)"
+  },
+  "product": {
+    "breadcrumb": "Calea paginii",
+    "home": "Acasă",
+    "machines": "Mașini",
+    "specs": "Caracteristici tehnice",
+    "features": "Particularități",
+    "videos": "Video",
+    "inquiry": "Solicită ofertă",
+    "photo": "Fotografia {n} din {total}",
+    "noPhoto": "Fotografie în curând",
+    "watch": "Vezi pe YouTube →"
+  },
+  "notFound": {
+    "title": "Pagina nu a fost găsită",
+    "text": "Adresa este greșită sau pagina nu mai există.",
+    "back": "Înapoi la prima pagină"
+  }
+}

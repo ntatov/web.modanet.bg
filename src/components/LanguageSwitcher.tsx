@@ -1,0 +1,56 @@
+"use client";
+
+import { useLocale } from "next-intl";
+import { useParams } from "next/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
+import { routing, type AppLocale } from "@/i18n/routing";
+
+/**
+ * Превключвател на език: остава на същата страница.
+ * На страница на машина, която няма превод на избрания език, води към каталога.
+ */
+export function LanguageSwitcher({
+  label,
+  names,
+  availability,
+  className = "",
+}: {
+  label: string;
+  names: Record<string, string>;
+  availability: Record<string, string[]>;
+  className?: string;
+}) {
+  const current = useLocale() as AppLocale;
+  const pathname = usePathname();
+  const params = useParams<{ slug?: string }>();
+  const slug = typeof params.slug === "string" ? params.slug : undefined;
+
+  return (
+    <nav aria-label={label} className={`flex items-center gap-1 text-[13px] font-extrabold ${className}`}>
+      {routing.locales.map((l) => {
+        const isCurrent = l === current;
+        const missing = pathname === "/machines/[slug]" && slug && !availability[slug]?.includes(l);
+        const href = missing
+          ? ("/machines" as const)
+          : ({ pathname, params: slug ? { slug } : undefined } as never);
+        return (
+          <Link
+            key={l}
+            href={href}
+            locale={l}
+            hrefLang={l}
+            lang={l}
+            title={names[l]}
+            aria-label={names[l]}
+            aria-current={isCurrent ? "true" : undefined}
+            className={`rounded-full px-2.5 py-1.5 uppercase transition ${
+              isCurrent ? "bg-btn text-btn-fg" : "text-muted hover:text-ink"
+            }`}
+          >
+            {l}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}

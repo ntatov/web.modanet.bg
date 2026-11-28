@@ -1,0 +1,165 @@
+{
+  "_note": "Общ технически речник. bg е източник; en/ro — превод от Claude, преглед от носител преди публикуване; sr, mk, sq — в Фаза 2.",
+  "terms": [
+    {
+      "bg": "вакуум",
+      "en": "vacuum",
+      "ro": "vacuum",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "серво мотор",
+      "en": "servo motor",
+      "ro": "servomotor",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "градиране",
+      "en": "grading",
+      "ro": "gradare",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "ножова глава",
+      "en": "cutting head",
+      "ro": "cap de tăiere",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "плотер",
+      "en": "plotter",
+      "ro": "plotter",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "разкрой",
+      "en": "nesting (marker making)",
+      "ro": "așezarea tiparelor (încadrare)",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "кройка",
+      "en": "pattern",
+      "ro": "tipar",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "разстилане",
+      "en": "spreading",
+      "ro": "întindere (desfășurare a țesăturii)",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "разтръскване",
+      "en": "shaking (relaxing)",
+      "ro": "scuturare (relaxare)",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "дунапрен",
+      "en": "foam",
+      "ro": "spumă poliuretanică",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "гъба",
+      "en": "sponge",
+      "ro": "burete",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "светлинна завеса",
+      "en": "light curtain",
+      "ro": "cortină de lumină",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "конфекция",
+      "en": "garment production",
+      "ro": "confecții",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "рязане",
+      "en": "cutting",
+      "ro": "tăiere",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "осцилиращ нож",
+      "en": "oscillating knife",
+      "ro": "cuțit oscilant",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "планетарен редуктор",
+      "en": "planetary gearbox",
+      "ro": "reductor planetar",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "кант",
+      "en": "piping",
+      "ro": "paspoal",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "капса",
+      "en": "snap fastener",
+      "ro": "capsă",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "шевна машина",
+      "en": "sewing machine",
+      "ro": "mașină de cusut",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    },
+    {
+      "bg": "контрол на качеството",
+      "en": "quality control",
+      "ro": "controlul calității",
+      "sr": "",
+      "mk": "",
+      "sq": ""
+    }
+  ]
+}

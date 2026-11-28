@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "siteName": "MODANET.BG",
+    "title": "MODANET.BG – mašine i sistemi za krojenje",
+    "description": "Savetujemo, isporučujemo, instaliramo i obučavamo. Mašine za krojenje, ploteri, mašine za prostiranje i softver za konfekciju, nameštaj i auto-industriju.",
+    "home": "MODANET.BG – početna"
+  },
+  "nav": {
+    "label": "Glavna navigacija",
+    "machines": "Mašine",
+    "services": "Usluge",
+    "gallery": "Galerija",
+    "about": "O nama",
+    "portal": "Portal",
+    "contacts": "Kontakt",
+    "inquiry": "Upit",
+    "openMenu": "Otvori meni",
+    "closeMenu": "Zatvori meni"
+  },
+  "lang": {
+    "label": "Jezik",
+    "names": {
+      "bg": "Български",
+      "en": "English",
+      "ro": "Română",
+      "sr": "Srpski",
+      "mk": "Македонски",
+      "sq": "Shqip"
+    }
+  },
+  "theme": {
+    "toggle": "Promeni između svetle i tamne teme",
+    "title": "Svetla / tamna tema"
+  },
+  "contact": {
+    "hours": "Pon–Pet 9:00–17:00",
+    "city": "Sofija, Bugarska"
+  },
+  "mail": {
+    "subject": "Upit sa modanet.bg",
+    "product": "Upit: {name}"
+  },
+  "hero": {
+    "eyebrow": "Tehnološko unapređenje od 2018.",
+    "title": "Mašine i sistemi za krojenje za vašu proizvodnju.",
+    "text": "Savetujemo, isporučujemo, instaliramo i obučavamo. Rešenja prilagođena potrebama svakog klijenta.",
+    "browse": "Pogledaj mašine",
+    "inquiry": "Pošalji upit"
+  },
+  "home": {
+    "machinesTitle": "Mašine i sistemi",
+    "fullCatalog": "Ceo katalog →",
+    "learnMore": "Saznaj više →",
+    "selectedEyebrow": "Sistem za jednoslojno krojenje",
+    "selectedText": "Automatska mašina za jednoslojno rezanje tekstila, sa vakuumskim fiksiranjem materijala.",
+    "details": "Pogledaj detalje",
+    "quote": "Upit",
+    "inKit": "Osnovni podaci"
+  },
+  "videos": {
+    "title": "Mašine u radu",
+    "watch": "Pogledaj na YouTube-u →",
+    "v1": {
+      "label": "Sistem za krojenje",
+      "title": "CNC sistem za krojenje TK23"
+    },
+    "v2": {
+      "label": "Referenca · Turska",
+      "title": "İpek Mobilya"
+    },
+    "v3": {
+      "label": "Automatizacija",
+      "title": "Sistem za prostiranje tkanine"
+    },
+    "v4": {
+      "label": "Šivenje",
+      "title": "Dürkopp Adler – jednoglava šivaća mašina"
+    }
+  },
+  "services": {
+    "title": "Usluge",
+    "s1": {
+      "title": "Konsultacije",
+      "text": "Analiziramo potrebe i zahteve svakog projekta kako bismo izabrali prava rešenja."
+    },
+    "s2": {
+      "title": "Projektovanje",
+      "text": "Stvaramo optimalne tehnologije prema poslovnim ciljevima i modernizaciji proizvodnje."
+    },
+    "s3": {
+      "title": "Prodaja i instalacija",
+      "text": "Isporučujemo i instaliramo mašine i tehnologije za glatku integraciju i siguran proces."
+    },
+    "s4": {
+      "title": "Obuka i podrška",
+      "text": "Obučavamo vaš tim i obezbeđujemo stalnu tehničku podršku."
+    }
+  },
+  "about": {
+    "title": "O nama",
+    "text": "MODANET.BG je vaš partner za tehnološko unapređenje. Od 2018. nudimo rešenja koja podstiču uspešan rast poslovanja.",
+    "t1": {
+      "year": "2018",
+      "title": "Početak",
+      "text": "Pokrenuli smo MODANET.BG sa vizijom inovacija i kvaliteta u tehnologiji."
+    },
+    "t2": {
+      "year": "2019",
+      "title": "Širenje",
+      "text": "Proširili smo portfolio i bazu klijenata."
+    },
+    "t3": {
+      "year": "2020",
+      "title": "Tim",
+      "text": "Povećali smo tim za 30% i zadržali nivo usluge."
+    },
+    "t4": {
+      "year": "2022",
+      "title": "Kvalitet",
+      "text": "Podigli smo standarde proizvoda i usluga."
+    },
+    "t5": {
+      "year": "2024",
+      "title": "Partnerstva",
+      "text": "Partnerstvo sa Altın Makina Ltd, Turska."
+    }
+  },
+  "portal": {
+    "title": "Portal",
+    "text": "Prijava za klijente i partnere.",
+    "enter": "Prijava →",
+    "blogTitle": "Blog",
+    "blogText": "Vesti, saveti i vodiči o mašinama.",
+    "soon": "Uskoro"
+  },
+  "cta": {
+    "title": "Tražite mašinu? Recite nam šta krojite.",
+    "text": "Pošaljite upit i dobijte odgovor u roku od 24 sata.",
+    "send": "Pošalji upit"
+  },
+  "footer": {
+    "machines": "Mašine",
+    "catalog": "Katalog",
+    "services": "Usluge",
+    "company": "Firma",
+    "about": "O nama",
+    "portal": "Portal",
+    "contacts": "Kontakt",
+    "rights": "© 2026 MODANET.BG d.o.o."
+  },
+  "partners": {
+    "altin": "Altın Makina",
+    "alfa": "Alfa Makine",
+    "official": "zvanični partner",
+    "partner": "partner",
+    "label": "Proizvođač"
+  },
+  "catalog": {
+    "title": "Mašine i sistemi",
+    "intro": "Oprema za krojenje i konfekciju kompanija Altın Makina (zvanični partner) i Alfa Makine. Cene i uslovi — na upit.",
+    "categories": "Kategorije",
+    "more": "Saznaj više →",
+    "download": "Preuzmi katalog (PDF)"
+  },
+  "product": {
+    "breadcrumb": "Putanja stranice",
+    "home": "Početna",
+    "machines": "Mašine",
+    "specs": "Tehničke karakteristike",
+    "features": "Karakteristike",
+    "videos": "Video",
+    "inquiry": "Zatraži ponudu",
+    "photo": "Fotografija {n} od {total}",
+    "noPhoto": "Fotografija uskoro",
+    "watch": "Pogledaj na YouTube-u →"
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Adresa je pogrešna ili stranica više ne postoji.",
+    "back": "Na početnu"
+  }
+}

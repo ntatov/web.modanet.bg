@@ -5,7 +5,7 @@
  * темата живее в атрибута data-theme на <html> и в localStorage,
  * а иконите се сменят с CSS, така че няма разлика между сървър и клиент.
  */
-export function ThemeToggle() {
+export function ThemeToggle({ label, title }: { label: string; title: string }) {
   function toggle() {
     const root = document.documentElement;
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
@@ -21,8 +21,8 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label="Смени между светла и тъмна тема"
-      title="Светла / тъмна тема"
+      aria-label={label}
+      title={title}
       className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line text-ink transition hover:bg-surface"
     >
       {/* Луна: показва се в светла тема */}

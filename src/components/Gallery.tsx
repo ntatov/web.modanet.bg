@@ -3,13 +3,24 @@
 import { useState } from "react";
 
 /** Голяма снимка и миниатюри, върху които може да се щракне. */
-export function Gallery({ files, alt }: { files: string[]; alt: string }) {
+export function Gallery({
+  files,
+  alt,
+  photoLabel,
+  noPhoto,
+}: {
+  files: string[];
+  alt: string;
+  /** Шаблон с {n} и {total} */
+  photoLabel: string;
+  noPhoto: string;
+}) {
   const [active, setActive] = useState(0);
 
   if (files.length === 0) {
     return (
       <div className="flex h-[320px] items-center justify-center rounded-3xl border border-line bg-card text-[13px] font-semibold text-muted sm:h-[440px]">
-        Снимка предстои
+        {noPhoto}
       </div>
     );
   }
@@ -31,7 +42,9 @@ export function Gallery({ files, alt }: { files: string[]; alt: string }) {
               key={f}
               type="button"
               onClick={() => setActive(i)}
-              aria-label={`Снимка ${i + 1} от ${files.length}`}
+              aria-label={photoLabel
+                .replace("{n}", String(i + 1))
+                .replace("{total}", String(files.length))}
               aria-pressed={i === active}
               className={`h-[90px] overflow-hidden rounded-2xl border bg-white sm:h-[110px] ${
                 i === active ? "border-accent border-2" : "border-line"

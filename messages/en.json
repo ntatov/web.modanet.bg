@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "siteName": "MODANET.BG",
+    "title": "MODANET.BG – cutting machines and systems",
+    "description": "We consult, supply, install and train. Cutting machines, plotters, spreading equipment and software for the garment, furniture and automotive industries.",
+    "home": "MODANET.BG – home"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "machines": "Machines",
+    "services": "Services",
+    "gallery": "Gallery",
+    "about": "About us",
+    "portal": "Portal",
+    "contacts": "Contacts",
+    "inquiry": "Inquiry",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "lang": {
+    "label": "Language",
+    "names": {
+      "bg": "Български",
+      "en": "English",
+      "ro": "Română",
+      "sr": "Srpski",
+      "mk": "Македонски",
+      "sq": "Shqip"
+    }
+  },
+  "theme": {
+    "toggle": "Switch between light and dark theme",
+    "title": "Light / dark theme"
+  },
+  "contact": {
+    "hours": "Mon–Fri 9:00–17:00",
+    "city": "Sofia, Bulgaria"
+  },
+  "mail": {
+    "subject": "Inquiry from modanet.bg",
+    "product": "Inquiry: {name}"
+  },
+  "hero": {
+    "eyebrow": "Technology upgrades since 2018",
+    "title": "Cutting machines and systems for your production.",
+    "text": "We consult, supply, install and train. Solutions tailored to the needs of every customer.",
+    "browse": "Browse machines",
+    "inquiry": "Send an inquiry"
+  },
+  "home": {
+    "machinesTitle": "Machines and systems",
+    "fullCatalog": "Full catalog →",
+    "learnMore": "Learn more →",
+    "selectedEyebrow": "Single-layer cutting system",
+    "selectedText": "Automatic machine for cutting textiles in a single layer, with vacuum hold-down of the material.",
+    "details": "View details",
+    "quote": "Inquiry",
+    "inKit": "Key data"
+  },
+  "videos": {
+    "title": "Machines at work",
+    "watch": "Watch on YouTube →",
+    "v1": {
+      "label": "Cutting system",
+      "title": "CNC cutting system TK23"
+    },
+    "v2": {
+      "label": "Reference · Turkey",
+      "title": "İpek Mobilya"
+    },
+    "v3": {
+      "label": "Automation",
+      "title": "Fabric spreading system"
+    },
+    "v4": {
+      "label": "Sewing",
+      "title": "Dürkopp Adler – single-head sewing machine"
+    }
+  },
+  "services": {
+    "title": "Services",
+    "s1": {
+      "title": "Consulting",
+      "text": "We analyse the needs and requirements of each project to choose the right solutions."
+    },
+    "s2": {
+      "title": "Design",
+      "text": "We create optimal technologies that fit your business goals and the modernisation of your production."
+    },
+    "s3": {
+      "title": "Sales and installation",
+      "text": "We supply and install machines and technologies for smooth integration and a reliable process."
+    },
+    "s4": {
+      "title": "Training and support",
+      "text": "We train your team and provide continuous technical support."
+    }
+  },
+  "about": {
+    "title": "About us",
+    "text": "MODANET.BG is your partner for technology upgrades. Since 2018 we have offered solutions that support successful business growth.",
+    "t1": {
+      "year": "2018",
+      "title": "The beginning",
+      "text": "We started MODANET.BG with a vision of innovation and quality in technology."
+    },
+    "t2": {
+      "year": "2019",
+      "title": "Expansion",
+      "text": "We expanded our portfolio and customer base."
+    },
+    "t3": {
+      "year": "2020",
+      "title": "Team",
+      "text": "We grew the team by 30% and kept the level of service."
+    },
+    "t4": {
+      "year": "2022",
+      "title": "Quality",
+      "text": "We raised the standards of our products and services."
+    },
+    "t5": {
+      "year": "2024",
+      "title": "Partnerships",
+      "text": "Partnership with Altın Makina Ltd, Turkey."
+    }
+  },
+  "portal": {
+    "title": "Portal",
+    "text": "Sign-in for customers and partners.",
+    "enter": "Sign in →",
+    "blogTitle": "Blog",
+    "blogText": "News, tips and guides for the machines.",
+    "soon": "Coming soon"
+  },
+  "cta": {
+    "title": "Looking for a machine? Tell us what you cut.",
+    "text": "Send an inquiry and get a reply within 24 hours.",
+    "send": "Send an inquiry"
+  },
+  "footer": {
+    "machines": "Machines",
+    "catalog": "Catalog",
+    "services": "Services",
+    "company": "Company",
+    "about": "About us",
+    "portal": "Portal",
+    "contacts": "Contacts",
+    "rights": "© 2026 MODANET.BG Ltd"
+  },
+  "partners": {
+    "altin": "Altın Makina",
+    "alfa": "Alfa Makine",
+    "official": "official partner",
+    "partner": "partner",
+    "label": "Manufacturer"
+  },
+  "catalog": {
+    "title": "Machines and systems",
+    "intro": "Cutting and garment production equipment from Altın Makina (official partner) and Alfa Makine. Prices and terms on request.",
+    "categories": "Categories",
+    "more": "Learn more →",
+    "download": "Download the catalog (PDF)"
+  },
+  "product": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "machines": "Machines",
+    "specs": "Technical specifications",
+    "features": "Features",
+    "videos": "Video",
+    "inquiry": "Request a quote",
+    "photo": "Photo {n} of {total}",
+    "noPhoto": "Photo coming soon",
+    "watch": "Watch on YouTube →"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address is wrong or the page no longer exists.",
+    "back": "Back to home"
+  }
+}

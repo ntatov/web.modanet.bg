@@ -1,0 +1,20 @@
+{
+  "contact": {
+    "phone": "+359 886 421 896",
+    "email": "n.tatov@modanet.bg",
+    "hours": "Пон–Пет 9:00–17:00",
+    "city": "гр. София"
+  },
+  "partners": [
+    {
+      "id": "altin",
+      "name": "Altın Makina",
+      "official": true
+    },
+    {
+      "id": "alfa",
+      "name": "Alfa Makine",
+      "official": false
+    }
+  ]
+}

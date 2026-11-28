@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "siteName": "MODANET.BG",
+    "title": "MODANET.BG – makina dhe sisteme prerjeje",
+    "description": "Këshillojmë, furnizojmë, instalojmë dhe trajnojmë. Makina prerjeje, plotera, makina shtrimi dhe softuer për industrinë e konfeksioneve, mobiljeve dhe automobilave.",
+    "home": "MODANET.BG – ballina"
+  },
+  "nav": {
+    "label": "Navigimi kryesor",
+    "machines": "Makina",
+    "services": "Shërbime",
+    "gallery": "Galeria",
+    "about": "Rreth nesh",
+    "portal": "Portali",
+    "contacts": "Kontakt",
+    "inquiry": "Kërkesë",
+    "openMenu": "Hap menunë",
+    "closeMenu": "Mbyll menunë"
+  },
+  "lang": {
+    "label": "Gjuha",
+    "names": {
+      "bg": "Български",
+      "en": "English",
+      "ro": "Română",
+      "sr": "Srpski",
+      "mk": "Македонски",
+      "sq": "Shqip"
+    }
+  },
+  "theme": {
+    "toggle": "Ndrysho midis temës së çelët dhe të errët",
+    "title": "Tema e çelët / e errët"
+  },
+  "contact": {
+    "hours": "E hën–E pre 9:00–17:00",
+    "city": "Sofje, Bullgari"
+  },
+  "mail": {
+    "subject": "Kërkesë nga modanet.bg",
+    "product": "Kërkesë: {name}"
+  },
+  "hero": {
+    "eyebrow": "Përmirësim teknologjik që nga 2018",
+    "title": "Makina dhe sisteme prerjeje për prodhimin tuaj.",
+    "text": "Këshillojmë, furnizojmë, instalojmë dhe trajnojmë. Zgjidhje të përshtatura sipas nevojave të çdo klienti.",
+    "browse": "Shiko makinat",
+    "inquiry": "Dërgo një kërkesë"
+  },
+  "home": {
+    "machinesTitle": "Makina dhe sisteme",
+    "fullCatalog": "I gjithë katalogu →",
+    "learnMore": "Mëso më shumë →",
+    "selectedEyebrow": "Sistem prerjeje me një shtresë",
+    "selectedText": "Makinë automatike për prerjen e tekstilit në një shtresë, me fiksim të materialit me vakum.",
+    "details": "Shiko detajet",
+    "quote": "Kërkesë",
+    "inKit": "Të dhënat kryesore"
+  },
+  "videos": {
+    "title": "Makinat në punë",
+    "watch": "Shiko në YouTube →",
+    "v1": {
+      "label": "Sistem prerjeje",
+      "title": "Sistem prerjeje CNC TK23"
+    },
+    "v2": {
+      "label": "Referencë · Turqi",
+      "title": "İpek Mobilya"
+    },
+    "v3": {
+      "label": "Automatizim",
+      "title": "Sistem për shtrimin e stofit"
+    },
+    "v4": {
+      "label": "Qepje",
+      "title": "Dürkopp Adler – makinë qepëse me një kokë"
+    }
+  },
+  "services": {
+    "title": "Shërbime",
+    "s1": {
+      "title": "Konsulta",
+      "text": "Analizojmë nevojat dhe kërkesat e çdo projekti për të zgjedhur zgjidhjet e duhura."
+    },
+    "s2": {
+      "title": "Projektim",
+      "text": "Krijojmë teknologji optimale sipas objektivave të biznesit dhe modernizimit të prodhimit."
+    },
+    "s3": {
+      "title": "Shitje dhe instalim",
+      "text": "Furnizojmë dhe instalojmë makina e teknologji për integrim të qetë dhe proces të sigurt."
+    },
+    "s4": {
+      "title": "Trajnim dhe mbështetje",
+      "text": "Trajnojmë ekipin tuaj dhe ofrojmë mbështetje teknike të vazhdueshme."
+    }
+  },
+  "about": {
+    "title": "Rreth nesh",
+    "text": "MODANET.BG është partneri juaj për përmirësim teknologjik. Që nga 2018 ofrojmë zgjidhje që mbështesin rritjen e suksesshme të biznesit.",
+    "t1": {
+      "year": "2018",
+      "title": "Fillimi",
+      "text": "E nisëm MODANET.BG me vizionin e inovacionit dhe cilësisë në teknologji."
+    },
+    "t2": {
+      "year": "2019",
+      "title": "Zgjerimi",
+      "text": "Zgjeruam portofolin dhe bazën e klientëve."
+    },
+    "t3": {
+      "year": "2020",
+      "title": "Ekipi",
+      "text": "E rritëm ekipin me 30% dhe ruajtëm nivelin e shërbimit."
+    },
+    "t4": {
+      "year": "2022",
+      "title": "Cilësia",
+      "text": "Ngritëm standardet e produkteve dhe shërbimeve tona."
+    },
+    "t5": {
+      "year": "2024",
+      "title": "Partneritete",
+      "text": "Partneritet me Altın Makina Ltd, Turqi."
+    }
+  },
+  "portal": {
+    "title": "Portali",
+    "text": "Hyrje për klientë dhe partnerë.",
+    "enter": "Hyr →",
+    "blogTitle": "Blogu",
+    "blogText": "Lajme, këshilla dhe udhëzues për makinat.",
+    "soon": "Së shpejti"
+  },
+  "cta": {
+    "title": "Kërkoni një makinë? Na tregoni çfarë materialesh përpunoni.",
+    "text": "Dërgoni një kërkesë dhe merrni përgjigje brenda 24 orësh.",
+    "send": "Dërgo një kërkesë"
+  },
+  "footer": {
+    "machines": "Makina",
+    "catalog": "Katalogu",
+    "services": "Shërbime",
+    "company": "Kompania",
+    "about": "Rreth nesh",
+    "portal": "Portali",
+    "contacts": "Kontakt",
+    "rights": "© 2026 MODANET.BG sh.p.k."
+  },
+  "partners": {
+    "altin": "Altın Makina",
+    "alfa": "Alfa Makine",
+    "official": "partner zyrtar",
+    "partner": "partner",
+    "label": "Prodhuesi"
+  },
+  "catalog": {
+    "title": "Makina dhe sisteme",
+    "intro": "Pajisje për prerje dhe konfeksione nga Altın Makina (partner zyrtar) dhe Alfa Makine. Çmimet dhe kushtet — me kërkesë.",
+    "categories": "Kategoritë",
+    "more": "Mëso më shumë →",
+    "download": "Shkarko katalogun (PDF)"
+  },
+  "product": {
+    "breadcrumb": "Rruga e faqes",
+    "home": "Ballina",
+    "machines": "Makina",
+    "specs": "Karakteristikat teknike",
+    "features": "Veçoritë",
+    "videos": "Video",
+    "inquiry": "Kërko ofertë",
+    "photo": "Fotoja {n} nga {total}",
+    "noPhoto": "Fotoja së shpejti",
+    "watch": "Shiko në YouTube →"
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Adresa është e gabuar ose faqja nuk ekziston më.",
+    "back": "Kthehu në ballinë"
+  }
+}

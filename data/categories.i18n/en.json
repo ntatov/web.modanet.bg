@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "cnc-cutting": "CNC cutting",
+    "special-cutting": "Specialised cutting and pressing",
+    "plotters": "Plotters",
+    "spreading-inspection": "Spreading, inspection and shaking",
+    "design-cad": "Design CAD",
+    "sewing": "Sewing machines",
+    "garment-equipment": "Garment production equipment",
+    "tables-qc": "Tables, stands and quality control",
+    "foam-cutting": "Foam cutting machines · Alfa Makine"
+  },
+  "subcategories": {
+    "cnc-cutting-1": "Single-layer",
+    "cnc-cutting-2": "Multi-layer",
+    "special-cutting-1": "Strips, presses, saw",
+    "plotters-1": "Dante",
+    "spreading-inspection-1": "Spreading",
+    "spreading-inspection-2": "Inspection and shaking",
+    "design-cad-1": "Software",
+    "sewing-1": "Industrial machines",
+    "garment-equipment-1": "Baskets, stands, racks",
+    "tables-qc-1": "Workstations",
+    "tables-qc-2": "Inspection and logistics",
+    "foam-cutting-1": "CNC and rotary",
+    "foam-cutting-2": "Vertical",
+    "foam-cutting-3": "Horizontal"
+  }
+}

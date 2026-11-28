@@ -40,5 +40,3 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# снимки на машините (свалят се със scripts/fetch-images.sh)
-/public/machines/

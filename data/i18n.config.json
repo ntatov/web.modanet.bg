@@ -1,0 +1,17 @@
+{
+  "locales": [
+    "bg",
+    "en",
+    "ro",
+    "sr",
+    "mk",
+    "sq"
+  ],
+  "defaultLocale": "bg",
+  "enabled": [
+    "bg",
+    "en",
+    "ro"
+  ],
+  "serbianScript": "Latn"
+}

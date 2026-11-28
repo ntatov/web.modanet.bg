@@ -1,5 +1,7 @@
-import Link from "next/link";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
+import { Link } from "@/i18n/navigation";
+
+export type Href = ComponentProps<typeof Link>["href"];
 
 export function Container({
   children,
@@ -29,7 +31,7 @@ export function ButtonLink({
   small = false,
   children,
 }: {
-  href: string;
+  href: Href | string;
   variant?: Variant;
   small?: boolean;
   children: ReactNode;
@@ -37,7 +39,7 @@ export function ButtonLink({
   const cls = `inline-flex items-center justify-center rounded-full font-bold transition ${
     small ? "px-5 py-3 text-[15px]" : "px-7 py-3.5 text-base"
   } ${variants[variant]}`;
-  const external = /^(https?:|mailto:|tel:)/.test(href);
+  const external = typeof href === "string" && /^(https?:|mailto:|tel:)/.test(href);
   if (external) {
     return (
       <a href={href} className={cls}>
@@ -46,7 +48,7 @@ export function ButtonLink({
     );
   }
   return (
-    <Link href={href} className={cls}>
+    <Link href={href as Href} className={cls}>
       {children}
     </Link>
   );
@@ -70,10 +72,10 @@ export function SectionTitle({ children }: { children: ReactNode }) {
 
 export function PhotoPlaceholder({
   className = "",
-  label = "Снимка предстои",
+  label,
 }: {
   className?: string;
-  label?: string;
+  label: string;
 }) {
   return (
     <div
@@ -88,10 +90,12 @@ export function VideoCard({
   id,
   label,
   title,
+  watch,
 }: {
   id: string;
   label?: string;
   title: string;
+  watch: string;
 }) {
   return (
     <a
@@ -129,7 +133,7 @@ export function VideoCard({
         ) : null}
         <span className="text-[17px] font-extrabold leading-snug">{title}</span>
         <span className="text-sm font-bold text-accent-ink group-hover:underline">
-          Гледай във YouTube →
+          {watch}
         </span>
       </div>
     </a>
@@ -140,7 +144,7 @@ export function TextLink({
   href,
   children,
 }: {
-  href: string;
+  href: Href;
   children: ReactNode;
 }) {
   return (
@@ -159,13 +163,15 @@ export function MachineImage({
   alt,
   className = "",
   pad = "p-3",
+  placeholder,
 }: {
   file?: string;
   alt: string;
   className?: string;
   pad?: string;
+  placeholder: string;
 }) {
-  if (!file) return <PhotoPlaceholder className={className} />;
+  if (!file) return <PhotoPlaceholder className={className} label={placeholder} />;
   return (
     <div className={`overflow-hidden bg-white ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
