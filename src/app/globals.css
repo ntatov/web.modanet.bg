@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Тъмната тема се включва с data-theme="dark" на <html>. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="light"] {
+  --page: #ffffff;
+  --ink: #2b2d31;
+  --muted: #5b5f66;
+  --line: #e6e4df;
+  --surface: #f6f5f2;
+  --chip: #ecebe6;
+  --card: #ffffff;
+  --accent: #ff6b1a;
+  --accent-ink: #b8500a;
+  --on-accent: #2b2d31;
+  --btn: #2b2d31;
+  --btn-fg: #ffffff;
+  --inv: #2b2d31;
+  --inv-fg: #ffffff;
+  --inv-muted: #c9cbcf;
+  --video: #1f2023;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --page: #2b2d31;
+  --ink: #ffffff;
+  --muted: #b4b7b9;
+  --line: #44474d;
+  --surface: #232528;
+  --chip: #3f4248;
+  --card: #34363b;
+  --accent: #ff6b1a;
+  --accent-ink: #ff8a4d;
+  --on-accent: #2b2d31;
+  --btn: #ffffff;
+  --btn-fg: #2b2d31;
+  --inv: #ffffff;
+  --inv-fg: #2b2d31;
+  --inv-muted: #5b5f66;
+  --video: #1b1c1f;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-chip: var(--chip);
+  --color-card: var(--card);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-on-accent: var(--on-accent);
+  --color-btn: var(--btn);
+  --color-btn-fg: var(--btn-fg);
+  --color-inv: var(--inv);
+  --color-inv-fg: var(--inv-fg);
+  --color-inv-muted: var(--inv-muted);
+  --color-video: var(--video);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Manrope Variable", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:target {
+  scroll-margin-top: 24px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
