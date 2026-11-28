@@ -43,9 +43,8 @@ export default async function MachinePage({ params }: PageProps<"/[locale]/machi
   const m = await getProduct(locale, slug);
   if (!m) notFound();
 
-  const [t, tn, tpar, category, inquiry] = await Promise.all([
+  const [t, tpar, category, inquiry] = await Promise.all([
     getTranslations({ locale, namespace: "product" }),
-    getTranslations({ locale, namespace: "nav" }),
     getTranslations({ locale, namespace: "partners" }),
     getCategoryName(locale, m.category),
     inquiryHref(locale, m.name),

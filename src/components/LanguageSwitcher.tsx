@@ -43,6 +43,10 @@ export function LanguageSwitcher({
             title={names[l]}
             aria-label={names[l]}
             aria-current={isCurrent ? "true" : undefined}
+            onClick={() => {
+              // Запомня ръчния избор, за да не го заменя автоматичното определяне по IP.
+              document.cookie = `NEXT_LOCALE=${l}; path=/; max-age=31536000; samesite=lax`;
+            }}
             className={`rounded-full px-2.5 py-1.5 uppercase transition ${
               isCurrent ? "bg-btn text-btn-fg" : "text-muted hover:text-ink"
             }`}
