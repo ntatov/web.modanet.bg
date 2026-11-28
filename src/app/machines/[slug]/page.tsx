@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactCta } from "@/components/ContactCta";
+import { Gallery } from "@/components/Gallery";
 import {
   ButtonLink,
   Container,
   Eyebrow,
-  PhotoPlaceholder,
   VideoCard,
 } from "@/components/ui";
 import { machineDetails } from "@/data/machines";
@@ -56,19 +56,7 @@ export default async function MachinePage({ params }: Props) {
 
             <div className="flex flex-wrap items-start gap-12">
               <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-3.5">
-                <PhotoPlaceholder
-                  className="h-[320px] rounded-3xl border border-line !bg-card sm:h-[440px]"
-                  label={`Снимка на ${m.name} предстои`}
-                />
-                <div className="grid grid-cols-3 gap-3.5">
-                  {[0, 1, 2].map((n) => (
-                    <PhotoPlaceholder
-                      key={n}
-                      className="h-[90px] rounded-2xl border border-line !bg-card sm:h-[110px]"
-                      label=""
-                    />
-                  ))}
-                </div>
+                <Gallery files={m.gallery} alt={m.name} />
               </div>
 
               <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5">
@@ -81,9 +69,9 @@ export default async function MachinePage({ params }: Props) {
                   {m.stats.map((s) => (
                     <div
                       key={s.label}
-                      className="flex flex-[1_1_150px] flex-col gap-1 rounded-2xl bg-surface px-5 py-[18px]"
+                      className="flex flex-[1_1_150px] flex-col gap-1 rounded-2xl bg-surface px-4 py-[18px]"
                     >
-                      <span className="text-xl font-extrabold tracking-tight sm:text-2xl">
+                      <span className="whitespace-nowrap text-xl font-extrabold tracking-tight">
                         {s.value}
                       </span>
                       <span className="text-[13px] font-semibold text-muted">

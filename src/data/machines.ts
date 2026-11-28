@@ -6,6 +6,8 @@ export type CatalogItem = {
   text: string;
   tags?: string[];
   slug?: string;
+  /** Файл в public/machines (сваля се със scripts/fetch-images.sh) */
+  image?: string;
 };
 
 export type CatalogGroup = { title: string; items: CatalogItem[] };
@@ -36,6 +38,7 @@ export const catalog: CatalogSection[] = [
             name: "Golden Cut TK 2516",
             text: "Рязане на текстил на един слой, с вакуумно фиксиране.",
             tags: ["250 × 160 см", "до 1800 мм/сек"],
+            image: "tk-2516.png",
             slug: "golden-cut-tk-2516",
           },
           {
@@ -47,21 +50,25 @@ export const catalog: CatalogSection[] = [
             name: "Golden Cut TK 2516 New",
             text: "Нова версия с подобрена система за подаване на вакуум.",
             tags: ["До 24 ч непрекъсната работа"],
+            image: "tk-2516-new.png",
           },
           {
             name: "Golden Cut Leather 1625",
             text: "Рязане на естествена кожа, плат и композитни материали.",
             tags: ["Оптични сензори"],
+            image: "leather-1625.png",
           },
           {
             name: "ÇK9-1670",
             text: "Двуглава машина за обувна и аксесоарна промишленост.",
             tags: ["1600 × 1600 мм", "до 1000 мм/сек"],
+            image: "ck9-1670.png",
           },
           {
             name: "Golden Cut Sponge 2516",
             text: "CNC машина за рязане на гъба с ножове и серводвигатели.",
             tags: ["160 × 250 × 16 см"],
+            image: "sponge-2516.jpg",
           },
         ],
       },
@@ -124,16 +131,19 @@ export const catalog: CatalogSection[] = [
             name: "Dante Smart HP45",
             text: "Мастиленоструен плотер за кройки, 4 касети HP45.",
             tags: ["200–220 см", "200 м²/час"],
+            image: "plotter-smart.png",
           },
           {
             name: "Dante Smart HP11",
             text: "Плотер с цифров дисплей и мрежова връзка.",
             tags: ["200 м²/час", "HPGL, PLT"],
+            image: "plotter-smart.png",
           },
           {
             name: "Dante Icon HP11",
             text: "Две ролки хартия, автоматично отрязване.",
             tags: ["200 м²/час", "Две ролки"],
+            image: "plotter-icon.png",
           },
           {
             name: "Машина за картонени кройки",
@@ -155,6 +165,7 @@ export const catalog: CatalogSection[] = [
             name: "Автоматична машина за разстилане",
             text: "Серво мотор, програмируема дължина и брой слоеве.",
             tags: ["160–240 см", "до 105 м/мин"],
+            image: "spreader.png",
           },
           {
             name: "Разстилане за един оператор",
@@ -170,16 +181,19 @@ export const catalog: CatalogSection[] = [
             name: "EM2 · контрол на трикотаж",
             text: "Навиване без опъване, специално осветление.",
             tags: ["Фотоклетка"],
+            image: "fabric-check-knit.png",
           },
           {
             name: "EM12 · контрол на тъкан",
             text: "Измерване с точност 0,2%, екран под 55°.",
             tags: ["0–60 м/мин", "2400 мм"],
+            image: "fabric-check-woven.png",
           },
           {
             name: "Машина за разтръскване",
             text: "Разтръскване и отлежаване на опънати рула.",
             tags: ["0–60 м/мин", "1800 мм"],
+            image: "shaker.png",
           },
         ],
       },
@@ -196,6 +210,7 @@ export const catalog: CatalogSection[] = [
             name: "DesignCad",
             text: "Конструиране, градиране и подреждане на кройки. Икономия около 9% плат.",
             tags: ["Windows", "DXF обмен"],
+            image: "design-cad.png",
           },
         ],
       },
@@ -212,6 +227,7 @@ export const catalog: CatalogSection[] = [
             name: "Шевни машини",
             text: "Права стъпка, обшивачки, двуиглови, бримки, копчета, оверлок.",
             tags: ["Серво мотор"],
+            image: "sewing.png",
           },
         ],
       },
@@ -342,6 +358,7 @@ export type MachineDetail = {
   kit: string[];
   advantages: { title: string; text: string }[];
   videos: { id: string; title: string }[];
+  gallery: string[];
 };
 
 export const machineDetails: Record<string, MachineDetail> = {
@@ -411,6 +428,7 @@ export const machineDetails: Record<string, MachineDetail> = {
         text: "Монтаж на място и възможност за онлайн обучение.",
       },
     ],
+    gallery: ["tk-2516.png", "tk-2516-2.png", "tk-2516-3.png"],
     videos: [
       { id: "2nUQBJcDWCk", title: "TK 2516 в работа – 1" },
       { id: "B_s9avMfsqc", title: "TK 2516 в работа – 2" },

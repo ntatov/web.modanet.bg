@@ -4,7 +4,7 @@ import {
   ButtonLink,
   Container,
   Eyebrow,
-  PhotoPlaceholder,
+  MachineImage,
   SectionTitle,
   TextLink,
   VideoCard,
@@ -71,7 +71,7 @@ export default function Home() {
                   key={m.name}
                   className="overflow-hidden rounded-[20px] border border-line bg-card"
                 >
-                  <PhotoPlaceholder className="h-[170px]" />
+                  <MachineImage file={m.image} alt={m.name} className="h-[170px]" />
                   <div className="flex flex-col gap-2.5 p-6">
                     <span className="text-xs font-bold uppercase tracking-[0.04em] text-muted">
                       {m.category}
@@ -114,7 +114,12 @@ export default function Home() {
               </div>
             </div>
             <div className="flex min-w-0 flex-[1_1_440px] flex-col gap-5">
-              <PhotoPlaceholder className="h-[260px] rounded-[20px]" label="Снимка на Golden Cut" />
+              <MachineImage
+                file={tk.gallery[0]}
+                alt={tk.name}
+                className="h-[260px] rounded-[20px] border border-line"
+                pad="p-4"
+              />
               <div className="rounded-[20px] border border-line bg-card p-7">
                 <dl>
                   {tk.highlights.map((row) => (

@@ -134,3 +134,33 @@ export function TextLink({
     </Link>
   );
 }
+
+/**
+ * Снимка на машина от public/machines. Фонът е светъл и в тъмна тема,
+ * защото снимките са с бял фон. Без снимка се показва заместител.
+ */
+export function MachineImage({
+  file,
+  alt,
+  className = "",
+  pad = "p-3",
+}: {
+  file?: string;
+  alt: string;
+  className?: string;
+  pad?: string;
+}) {
+  if (!file) return <PhotoPlaceholder className={className} />;
+  return (
+    <div className={`overflow-hidden bg-white ${className}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={`/machines/${file}`}
+        alt={alt}
+        loading="lazy"
+        decoding="async"
+        className={`h-full w-full object-contain ${pad}`}
+      />
+    </div>
+  );
+}

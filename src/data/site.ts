@@ -64,23 +64,27 @@ export const featured = [
     name: "Golden Cut TK 2516",
     text: "Автоматична машина за рязане на текстил на един слой. Работна площ 250 × 160 см, скорост до 1800 мм/сек.",
     href: "/machines/golden-cut-tk-2516",
+    image: "tk-2516.png",
   },
   {
     category: "Разстилане",
     name: "Автоматична машина за разстилане",
     text: "Разстила плат с ширина 160–240 см със скорост до 105 м/мин, с програмируема дължина и брой слоеве.",
     href: "/machines#razstilane",
+    image: "spreader.png",
   },
   {
     category: "Софтуер",
     name: "Design CAD",
     text: "Софтуер за кройки и разкрой за конфекция, мебелна и автомобилна промишленост. Около 9% средна икономия на плат по данни на производителя.",
     href: "/machines#design-cad",
+    image: "design-cad.png",
   },
   {
     category: "Плотери",
     name: "Плотер Smart и Icon",
     text: "Чертане до 200 м² на час, с автоматично отрязване на хартията и две ролки.",
     href: "/machines#ploteri",
+    image: "plotter-smart.png",
   },
 ];

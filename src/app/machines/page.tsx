@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactCta } from "@/components/ContactCta";
-import { Container, PhotoPlaceholder } from "@/components/ui";
+import { Container, MachineImage } from "@/components/ui";
 import { catalog, catalogIntro, type CatalogItem } from "@/data/machines";
 import { site } from "@/data/site";
 
@@ -18,7 +18,7 @@ function inquiryFor(name: string) {
 function MachineCard({ item }: { item: CatalogItem }) {
   return (
     <article className="flex flex-col overflow-hidden rounded-[20px] border border-line bg-card">
-      <PhotoPlaceholder className="h-[150px]" />
+      <MachineImage file={item.image} alt={item.name} className="h-[150px]" />
       <div className="flex flex-1 flex-col gap-2.5 p-6">
         <h4 className="text-lg font-extrabold leading-tight">{item.name}</h4>
         <p className="text-[15px] leading-relaxed text-muted">{item.text}</p>
