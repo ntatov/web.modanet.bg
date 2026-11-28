@@ -100,8 +100,23 @@ export function VideoCard({
       rel="noopener noreferrer"
       className="group block overflow-hidden rounded-[20px] border border-line bg-card transition hover:-translate-y-0.5"
     >
-      <div className="flex h-[150px] items-center justify-center bg-video">
-        <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true">
+      <div className="relative flex h-[150px] items-center justify-center overflow-hidden bg-video">
+        {/* Миниатюра от YouTube; ако липсва, остава тъмният фон. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover opacity-80 transition group-hover:opacity-100"
+        />
+        <svg
+          width="56"
+          height="56"
+          viewBox="0 0 56 56"
+          aria-hidden="true"
+          className="relative drop-shadow-lg"
+        >
           <circle cx="28" cy="28" r="28" fill="#FF6B1A" />
           <path d="M23 18l17 10-17 10z" fill="#2B2D31" />
         </svg>
