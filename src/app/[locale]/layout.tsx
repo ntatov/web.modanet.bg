@@ -6,6 +6,7 @@ import "@fontsource-variable/manrope";
 import "../globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { BackToTop } from "@/components/BackToTop";
 import { BASE_URL, routing, type AppLocale } from "@/i18n/routing";
 import { getAvailability } from "@/lib/catalog";
 import { htmlLang, ogLocale } from "@/lib/seo";
@@ -38,6 +39,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   const availability = await getAvailability();
   const tl = await getTranslations({ locale, namespace: "lang" });
   const langNames = tl.raw("names") as Record<string, string>;
+  const backToTop = (await getTranslations({ locale }))("backToTop");
 
   return (
     <html
@@ -54,6 +56,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
           <SiteHeader locale={locale} availability={availability} langNames={langNames} />
           <main className="flex-1">{children}</main>
           <SiteFooter locale={locale} availability={availability} langNames={langNames} />
+          <BackToTop label={backToTop} />
         </NextIntlClientProvider>
       </body>
     </html>
