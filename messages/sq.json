@@ -8,6 +8,7 @@
   "nav": {
     "label": "Navigimi kryesor",
     "machines": "Makina",
+    "blog": "Blog",
     "services": "Shërbime",
     "gallery": "Galeria",
     "about": "Rreth nesh",
@@ -143,6 +144,7 @@
     "machines": "Makina",
     "catalog": "Katalogu",
     "services": "Shërbime",
+    "blog": "Blog",
     "company": "Kompania",
     "about": "Rreth nesh",
     "portal": "Portali",
@@ -179,5 +181,16 @@
     "title": "Faqja nuk u gjet",
     "text": "Adresa është e gabuar ose faqja nuk ekziston më.",
     "back": "Kthehu në ballinë"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Artikuj praktikë për prerjen, vendosjen e modeleve dhe makinat për prodhimin e tekstilit dhe mobiljeve.",
+    "empty": "Artikujt vijnë së shpejti.",
+    "read": "Lexo artikullin →",
+    "back": "← Të gjithë artikujt",
+    "ctaTitle": "Keni një pyetje për prodhimin tuaj?",
+    "ctaText": "Dërgoni një kërkesë dhe ju përgjigjemi brenda 24 orësh.",
+    "ctaInquiry": "Dërgoni një kërkesë",
+    "ctaMachine": "Shikoni makinën: {name}"
   }
 }

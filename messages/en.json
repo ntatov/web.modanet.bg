@@ -8,6 +8,7 @@
   "nav": {
     "label": "Main navigation",
     "machines": "Machines",
+    "blog": "Blog",
     "services": "Services",
     "gallery": "Gallery",
     "about": "About us",
@@ -143,6 +144,7 @@
     "machines": "Machines",
     "catalog": "Catalog",
     "services": "Services",
+    "blog": "Blog",
     "company": "Company",
     "about": "About us",
     "portal": "Portal",
@@ -179,5 +181,16 @@
     "title": "Page not found",
     "text": "The address is wrong or the page no longer exists.",
     "back": "Back to home"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Practical articles on cutting, marker making and machines for textile and furniture production.",
+    "empty": "Articles are coming soon.",
+    "read": "Read the article →",
+    "back": "← All articles",
+    "ctaTitle": "Have a question about your production?",
+    "ctaText": "Send an inquiry and we will reply within 24 hours.",
+    "ctaInquiry": "Send an inquiry",
+    "ctaMachine": "See the machine: {name}"
   }
 }

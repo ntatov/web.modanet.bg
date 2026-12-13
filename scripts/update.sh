@@ -9,7 +9,7 @@ main() {
   cd "$(dirname "$0")/.."
   echo "== Код от GitHub"
   # стари файлове от предишни версии (напр. src/app/page.tsx) не бива да остават
-  rm -rf src data messages
+  rm -rf src data messages content
   curl -fsSL -o /tmp/modanet.tar.gz \
     https://codeload.github.com/ntatov/web.modanet.bg/tar.gz/refs/heads/main
   tar -xzf /tmp/modanet.tar.gz -C . --strip-components=1

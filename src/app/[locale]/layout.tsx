@@ -9,6 +9,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { BackToTop } from "@/components/BackToTop";
 import { BASE_URL, routing, type AppLocale } from "@/i18n/routing";
 import { getAvailability } from "@/lib/catalog";
+import { blogSwitchMap } from "@/lib/blog";
 import { htmlLang, ogLocale } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -37,6 +38,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   setRequestLocale(locale);
 
   const availability = await getAvailability();
+  const blogMap = blogSwitchMap();
   const tl = await getTranslations({ locale, namespace: "lang" });
   const langNames = tl.raw("names") as Record<string, string>;
   const backToTop = (await getTranslations({ locale }))("backToTop");
@@ -53,9 +55,9 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       </head>
       <body className="flex min-h-full flex-col font-sans">
         <NextIntlClientProvider messages={{}}>
-          <SiteHeader locale={locale} availability={availability} langNames={langNames} />
+          <SiteHeader locale={locale} availability={availability} langNames={langNames} blogMap={blogMap} />
           <main className="flex-1">{children}</main>
-          <SiteFooter locale={locale} availability={availability} langNames={langNames} />
+          <SiteFooter locale={locale} availability={availability} langNames={langNames} blogMap={blogMap} />
           <BackToTop label={backToTop} />
         </NextIntlClientProvider>
       </body>

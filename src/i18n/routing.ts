@@ -33,6 +33,8 @@ export const routing = defineRouting({
     "/": "/",
     "/machines": localized(""),
     "/machines/[slug]": localized("/[slug]"),
+    "/blog": "/blog",
+    "/blog/[slug]": "/blog/[slug]",
   },
 });
 

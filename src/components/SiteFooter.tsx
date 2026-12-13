@@ -10,10 +10,12 @@ export async function SiteFooter({
   locale,
   availability,
   langNames,
+  blogMap,
 }: {
   locale: AppLocale;
   availability: Record<string, string[]>;
   langNames: Record<string, string>;
+  blogMap: Record<string, Partial<Record<string, string>>>;
 }) {
   const t = await getTranslations({ locale, namespace: "footer" });
   const tl = await getTranslations({ locale, namespace: "lang" });
@@ -29,6 +31,7 @@ export async function SiteFooter({
                 <span className="font-extrabold">{t("machines")}</span>
                 <Link href="/machines" className={linkCls}>{t("catalog")}</Link>
                 <Link href={{ pathname: "/", hash: "services" }} className={linkCls}>{t("services")}</Link>
+                <Link href="/blog" className={linkCls}>{t("blog")}</Link>
               </div>
               <div className="flex flex-col gap-2.5">
                 <span className="font-extrabold">{t("company")}</span>
@@ -44,7 +47,7 @@ export async function SiteFooter({
           </div>
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5 text-[13px] text-muted">
             <span>{t("rights")}</span>
-            <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} />
+            <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} blogMap={blogMap} />
           </div>
         </div>
       </Container>
