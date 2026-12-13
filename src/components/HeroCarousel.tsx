@@ -120,11 +120,6 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
           transform: `translate(${circle.x + px * -24}px, ${circle.y + py * -24}px) scale(${circle.s})`,
         }}
       />
-      <div
-        aria-hidden="true"
-        className="absolute bottom-[86px] left-[22px] h-3 w-3 rounded-full bg-accent opacity-70 transition-transform duration-700"
-        style={{ transform: `translate(${px * 14}px, ${py * 14}px)` }}
-      />
 
       {/* Снимките */}
       <div
@@ -175,7 +170,7 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
           <p className="truncate text-xs font-bold uppercase tracking-[0.04em] text-muted">{slide.category}</p>
           <Link
             href={{ pathname: "/machines/[slug]", params: { slug: slide.slug } }}
-            className="mt-1 block truncate text-lg font-extrabold leading-tight hover:underline sm:text-xl"
+            className="mt-1 line-clamp-2 text-base font-extrabold leading-tight hover:underline sm:text-lg"
           >
             {slide.name}
           </Link>
