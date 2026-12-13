@@ -109,6 +109,16 @@ export const featuredIds = [
   "dante-smart-hp45",
 ];
 
+/** Машините във въртележката на началната страница (по ред). */
+export const heroSlideIds = [
+  "golden-cut-ck-2025",
+  "golden-cut-tk-2516",
+  "automatic-spreading-machine",
+  "alfa-sponge-240-cnc",
+  "dante-smart-hp45",
+  "alfa-ad-600-rotary",
+];
+
 export const videoIds = ["2nUQBJcDWCk", "WkaQMLywuiA", "IpRnMQN3aaw", "vRrYquFaqYI"] as const;
 
 export const portalUrl = "https://portal.modanet.bg";

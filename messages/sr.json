@@ -46,7 +46,13 @@
     "title": "Mašine i automatizacija za vašu proizvodnju.",
     "text": "Savetujemo, isporučujemo, instaliramo i obučavamo. Rešenja prilagođena potrebama svakog klijenta.",
     "browse": "Pogledaj mašine",
-    "inquiry": "Pošalji upit"
+    "inquiry": "Pošalji upit",
+    "carousel": {
+      "label": "Izdvojene mašine",
+      "prev": "Prethodna mašina",
+      "next": "Sledeća mašina",
+      "goTo": "Mašina {n} od {total}"
+    }
   },
   "home": {
     "machinesTitle": "Mašine i sistemi",

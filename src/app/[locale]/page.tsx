@@ -3,8 +3,9 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { enabledLocales, type AppLocale } from "@/i18n/routing";
 import { ContactCta } from "@/components/ContactCta";
+import { HeroCarousel } from "@/components/HeroCarousel";
 import { ButtonLink, Container, Eyebrow, MachineImage, SectionTitle, TextLink, VideoCard } from "@/components/ui";
-import { featuredIds, getCategoryName, getProducts, portalUrl, videoIds } from "@/lib/catalog";
+import { featuredIds, getCategoryName, heroSlideIds, getProducts, portalUrl, videoIds } from "@/lib/catalog";
 import { inquiryHref } from "@/lib/mail";
 import { alternatesFor } from "@/lib/seo";
 
@@ -36,6 +37,15 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
   const featured = featuredIds.map((id) => byId[id]).filter(Boolean);
   const tk = byId["golden-cut-tk-2516"];
   const cats = await Promise.all(featured.map((p) => getCategoryName(locale, p.category)));
+  const heroProducts = heroSlideIds.map((id) => byId[id]).filter((p) => p && p.hasPhoto && p.images[0]);
+  const heroSlides = await Promise.all(
+    heroProducts.map(async (p) => ({
+      slug: p.slug,
+      name: p.name,
+      category: await getCategoryName(locale, p.category),
+      image: p.images[0],
+    })),
+  );
 
   return (
     <>
@@ -57,12 +67,15 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
                 <ButtonLink href={inquiry} variant="outline">{t("inquiry")}</ButtonLink>
               </div>
             </div>
-            <div
-              aria-hidden="true"
-              className="relative h-[320px] min-w-0 flex-[1_1_400px] overflow-hidden rounded-[28px] bg-surface lg:h-[460px]"
-            >
-              <div className="absolute -right-[70px] -top-[70px] h-[340px] w-[340px] rounded-full bg-accent" />
-            </div>
+            <HeroCarousel
+              slides={heroSlides}
+              labels={{
+                region: t("carousel.label"),
+                prev: t("carousel.prev"),
+                next: t("carousel.next"),
+                goTo: t("carousel.goTo"),
+              }}
+            />
           </div>
         </Container>
       </section>

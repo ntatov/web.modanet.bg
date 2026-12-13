@@ -46,7 +46,13 @@
     "title": "Machines and automation for your production.",
     "text": "We consult, supply, install and train. Solutions tailored to the needs of every customer.",
     "browse": "Browse machines",
-    "inquiry": "Send an inquiry"
+    "inquiry": "Send an inquiry",
+    "carousel": {
+      "label": "Featured machines",
+      "prev": "Previous machine",
+      "next": "Next machine",
+      "goTo": "Machine {n} of {total}"
+    }
   },
   "home": {
     "machinesTitle": "Machines and systems",
