@@ -47,6 +47,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
     <html
       lang={htmlLang[locale]}
       data-theme="light"
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className="h-full"
     >
