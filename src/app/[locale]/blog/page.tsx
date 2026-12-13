@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { MachineImage } from "@/components/ui";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { AppLocale } from "@/i18n/routing";
@@ -44,7 +45,15 @@ export default async function BlogPage({ params }: PageProps<"/[locale]/blog">) 
               {posts.map((p) => (
                 <li key={p.slug}>
                   <article className="group relative flex h-full flex-col gap-3 rounded-[20px] border border-line bg-card p-7 transition hover:-translate-y-0.5 hover:border-ink">
-                    <h2 className="text-xl font-extrabold leading-snug tracking-tight">
+                    {p.image ? (
+                      <MachineImage
+                        file={p.image}
+                        alt={p.imageAlt ?? p.title}
+                        placeholder=""
+                        className="mb-2 aspect-[16/10] rounded-[14px] border border-line"
+                      />
+                    ) : null}
+                    <h2 className="text-2xl font-extrabold leading-snug tracking-tight sm:text-[28px]">
                       <Link
                         href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }}
                         className="after:absolute after:inset-0 after:rounded-[20px]"

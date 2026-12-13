@@ -128,12 +128,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "Portal B2B",
     "text": "Autentificare pentru clienți și parteneri.",
     "enter": "Intră →",
     "blogTitle": "Blog",
     "blogText": "Noutăți, sfaturi și ghiduri despre mașini.",
-    "soon": "În curând"
+    "soon": "În curând",
+    "allPosts": "Toate articolele →"
   },
   "cta": {
     "title": "Căutați o mașină? Spuneți-ne ce croiți.",

@@ -47,6 +47,7 @@ export async function SiteFooter({
           </div>
           <div className="flex flex-wrap items-center justify-between gap-4 border-t border-line pt-5 text-[13px] text-muted">
             <span>{t("rights")}</span>
+            <Link href="/blog" className="font-semibold text-ink hover:text-accent-ink">{t("blog")}</Link>
             <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} blogMap={blogMap} />
           </div>
         </div>

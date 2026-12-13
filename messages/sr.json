@@ -128,12 +128,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "B2B portal",
     "text": "Prijava za klijente i partnere.",
     "enter": "Prijava →",
     "blogTitle": "Blog",
     "blogText": "Vesti, saveti i vodiči o mašinama.",
-    "soon": "Uskoro"
+    "soon": "Uskoro",
+    "allPosts": "Svi članci →"
   },
   "cta": {
     "title": "Tražite mašinu? Recite nam šta krojite.",

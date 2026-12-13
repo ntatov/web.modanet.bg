@@ -128,12 +128,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "B2B Portal",
     "text": "Sign-in for customers and partners.",
     "enter": "Sign in →",
     "blogTitle": "Blog",
     "blogText": "News, tips and guides for the machines.",
-    "soon": "Coming soon"
+    "soon": "Coming soon",
+    "allPosts": "All articles →"
   },
   "cta": {
     "title": "Looking for a machine? Tell us what you cut.",

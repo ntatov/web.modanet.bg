@@ -128,12 +128,13 @@
     }
   },
   "portal": {
-    "title": "Portali",
+    "title": "Portali B2B",
     "text": "Hyrje për klientë dhe partnerë.",
     "enter": "Hyr →",
     "blogTitle": "Blogu",
     "blogText": "Lajme, këshilla dhe udhëzues për makinat.",
-    "soon": "Së shpejti"
+    "soon": "Së shpejti",
+    "allPosts": "Të gjitha artikujt →"
   },
   "cta": {
     "title": "Kërkoni një makinë? Na tregoni çfarë materialesh përpunoni.",

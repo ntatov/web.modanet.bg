@@ -69,7 +69,7 @@ export default async function MachinePage({ params }: PageProps<"/[locale]/machi
                 <Gallery
                   files={m.images}
                   alt={m.name}
-                  photoLabel={t("photo")}
+                  photoLabel={t.raw("photo") as string}
                   noPhoto={t("noPhoto")}
                 />
               </div>

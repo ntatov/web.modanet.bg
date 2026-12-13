@@ -19,6 +19,9 @@ export type PostMeta = {
   published: boolean;
   /** slug на машината от каталога, към която води блокът в края. */
   machine?: string;
+  /** Снимка за корица: име на файл от public/machines. */
+  image?: string;
+  imageAlt?: string;
   /** Дата на публикуване (YYYY-MM-DD), по желание. */
   date?: string;
   /** Дата на последна промяна (YYYY-MM-DD), по желание. */
@@ -56,6 +59,8 @@ function readAll(): Post[] {
         keywords: Array.isArray(data.keywords) ? data.keywords.map(String) : [],
         published: data.published === true,
         machine: data.machine ? String(data.machine) : undefined,
+        image: data.image ? String(data.image) : undefined,
+        imageAlt: data.imageAlt ? String(data.imageAlt) : undefined,
         date: isoDate(data.date),
         updated: isoDate(data.updated),
         body: content,

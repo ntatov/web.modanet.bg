@@ -52,7 +52,7 @@ export async function SiteHeader({
             aria-label={t("label")}
             className="hidden items-center gap-5 whitespace-nowrap text-[15px] font-semibold xl:flex"
           >
-            {items.map((item) =>
+            {items.filter((item) => item.href !== "/blog").map((item) =>
               item.external ? (
                 <a key={item.label} href={item.href as string} className="hover:text-accent-ink">
                   {item.label}
@@ -63,6 +63,9 @@ export async function SiteHeader({
                 </Link>
               ),
             )}
+            <ButtonLink href="/blog" variant="outline" small>
+              {t("blog")}
+            </ButtonLink>
             <ButtonLink href={inquiry} variant="dark" small>
               {t("inquiry")}
             </ButtonLink>

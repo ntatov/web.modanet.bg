@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { getPathname, Link } from "@/i18n/navigation";
 import { BASE_URL, type AppLocale } from "@/i18n/routing";
-import { ButtonLink, Container } from "@/components/ui";
+import { ButtonLink, Container, MachineImage } from "@/components/ui";
 import { Mdx } from "@/components/Mdx";
 import { getAllPosts, getPost } from "@/lib/blog";
 import { getProduct } from "@/lib/catalog";
@@ -39,13 +40,41 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
       url: alternates.canonical as string,
       locale: ogLocale[locale],
       alternateLocale: (Object.keys(post.alternates) as AppLocale[]).map((x) => ogLocale[x]),
+      ...(post.image ? { images: [{ url: `/machines/${post.image}`, alt: post.imageAlt ?? post.title }] } : {}),
       ...(post.date ? { publishedTime: post.date } : {}),
       ...(post.updated ? { modifiedTime: post.updated } : {}),
     },
   };
 }
 
-export default async function BlogPostPage({ params }: PageProps<"/[locale]/blog/[slug]">) {
+export default function BlogPostPage({ params }: PageProps<"/[locale]/blog/[slug]">) {
+  return (
+    <Suspense fallback={<PostSkeleton />}>
+      <BlogPost params={params} />
+    </Suspense>
+  );
+}
+
+function PostSkeleton() {
+  return (
+    <Container className="pb-20 pt-2">
+      <div className="mx-auto flex max-w-[760px] animate-pulse flex-col gap-7" aria-hidden="true">
+        <div className="h-5 w-40 rounded-full bg-surface" />
+        <div className="flex flex-col gap-4">
+          <div className="h-12 w-full rounded-2xl bg-surface sm:h-16" />
+          <div className="h-12 w-4/5 rounded-2xl bg-surface sm:h-16" />
+          <div className="h-6 w-full rounded-full bg-surface" />
+        </div>
+        <div className="h-64 w-full rounded-[14px] bg-surface" />
+        <div className="h-4 w-full rounded-full bg-surface" />
+        <div className="h-4 w-11/12 rounded-full bg-surface" />
+        <div className="h-4 w-10/12 rounded-full bg-surface" />
+      </div>
+    </Container>
+  );
+}
+
+async function BlogPost({ params }: { params: PageProps<"/[locale]/blog/[slug]">["params"] }) {
   const { locale: l, slug } = await params;
   const locale = l as AppLocale;
   setRequestLocale(locale);
@@ -90,11 +119,21 @@ export default async function BlogPostPage({ params }: PageProps<"/[locale]/blog
             </nav>
 
             <header className="flex flex-col gap-4">
-              <h1 className="text-[34px] font-extrabold leading-[1.1] tracking-[-0.03em] sm:text-[48px]">
+              <h1 className="text-[40px] font-extrabold leading-[1.08] tracking-[-0.03em] sm:text-[60px]">
                 {post.title}
               </h1>
               <p className="text-lg leading-relaxed text-muted">{post.description}</p>
             </header>
+
+            {post.image ? (
+              <MachineImage
+                file={post.image}
+                alt={post.imageAlt ?? post.title}
+                placeholder=""
+                pad="p-4"
+                className="aspect-[16/9] rounded-[14px] border border-line"
+              />
+            ) : null}
 
             <Mdx source={post.body} inquiryHref={inquiry} />
 
