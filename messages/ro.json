@@ -47,7 +47,13 @@
     "title": "Mașini și automatizare pentru producția dvs.",
     "text": "Oferim consultanță, livrăm, instalăm și instruim. Soluții adaptate nevoilor fiecărui client.",
     "browse": "Vezi mașinile",
-    "inquiry": "Trimite o solicitare"
+    "inquiry": "Trimite o solicitare",
+    "carousel": {
+      "label": "Utilaje recomandate",
+      "prev": "Utilajul anterior",
+      "next": "Utilajul următor",
+      "goTo": "Utilajul {n} din {total}"
+    }
   },
   "home": {
     "machinesTitle": "Mașini și sisteme",

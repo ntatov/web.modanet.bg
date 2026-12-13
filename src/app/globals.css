@@ -198,3 +198,14 @@ body {
 .blog-table tr:last-child td {
   border-bottom: 0;
 }
+
+/* Лента за напредъка на въртележката в героя */
+@keyframes hero-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+.hero-progress {
+  animation-name: hero-progress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}

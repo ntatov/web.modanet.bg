@@ -47,7 +47,13 @@
     "title": "Makina dhe automatizim për prodhimin tuaj.",
     "text": "Këshillojmë, furnizojmë, instalojmë dhe trajnojmë. Zgjidhje të përshtatura sipas nevojave të çdo klienti.",
     "browse": "Shiko makinat",
-    "inquiry": "Dërgo një kërkesë"
+    "inquiry": "Dërgo një kërkesë",
+    "carousel": {
+      "label": "Makineri të përzgjedhura",
+      "prev": "Makineria e mëparshme",
+      "next": "Makineria tjetër",
+      "goTo": "Makineria {n} nga {total}"
+    }
   },
   "home": {
     "machinesTitle": "Makina dhe sisteme",
