@@ -13,10 +13,12 @@ export async function SiteHeader({
   locale,
   availability,
   langNames,
+  blogMap,
 }: {
   locale: AppLocale;
   availability: Record<string, string[]>;
   langNames: Record<string, string>;
+  blogMap: Record<string, Partial<Record<string, string>>>;
 }) {
   const t = await getTranslations({ locale, namespace: "nav" });
   const th = await getTranslations({ locale, namespace: "theme" });
@@ -26,6 +28,7 @@ export async function SiteHeader({
 
   const items: { label: string; href: Href | string; external?: boolean }[] = [
     { label: t("machines"), href: "/machines" },
+    { label: t("blog"), href: "/blog" },
     { label: t("services"), href: { pathname: "/", hash: "services" } },
     { label: t("gallery"), href: { pathname: "/", hash: "gallery" } },
     { label: t("about"), href: { pathname: "/", hash: "about" } },
@@ -34,7 +37,7 @@ export async function SiteHeader({
   ];
 
   const switcher = (
-    <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} />
+    <LanguageSwitcher label={tl("label")} names={langNames} availability={availability} blogMap={blogMap} />
   );
 
   return (
@@ -47,9 +50,9 @@ export async function SiteHeader({
 
           <nav
             aria-label={t("label")}
-            className="hidden items-center gap-6 text-[15px] font-semibold lg:flex"
+            className="hidden items-center gap-5 whitespace-nowrap text-[15px] font-semibold xl:flex"
           >
-            {items.map((item) =>
+            {items.filter((item) => item.href !== "/blog").map((item) =>
               item.external ? (
                 <a key={item.label} href={item.href as string} className="hover:text-accent-ink">
                   {item.label}
@@ -60,6 +63,9 @@ export async function SiteHeader({
                 </Link>
               ),
             )}
+            <ButtonLink href="/blog" variant="outline" small>
+              {t("blog")}
+            </ButtonLink>
             <ButtonLink href={inquiry} variant="dark" small>
               {t("inquiry")}
             </ButtonLink>
@@ -67,7 +73,7 @@ export async function SiteHeader({
             <ThemeToggle label={th("toggle")} title={th("title")} />
           </nav>
 
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             <ThemeToggle label={th("toggle")} title={th("title")} />
             <MobileMenu
               items={items}

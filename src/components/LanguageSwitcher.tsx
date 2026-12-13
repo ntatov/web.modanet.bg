@@ -8,16 +8,20 @@ import { routing, type AppLocale } from "@/i18n/routing";
 /**
  * Превключвател на език: остава на същата страница.
  * На страница на машина, която няма превод на избрания език, води към каталога.
+ * На статия в блога води към превода ѝ (друг slug), а без превод – към списъка със статии.
  */
 export function LanguageSwitcher({
   label,
   names,
   availability,
+  blogMap = {},
   className = "",
 }: {
   label: string;
   names: Record<string, string>;
   availability: Record<string, string[]>;
+  /** "<език>:<slug>" → slug на превода за всеки език (от lib/blog). */
+  blogMap?: Record<string, Partial<Record<string, string>>>;
   className?: string;
 }) {
   const current = useLocale() as AppLocale;
@@ -29,10 +33,18 @@ export function LanguageSwitcher({
     <nav aria-label={label} className={`flex items-center gap-1 text-[13px] font-extrabold ${className}`}>
       {routing.locales.map((l) => {
         const isCurrent = l === current;
-        const missing = pathname === "/machines/[slug]" && slug && !availability[slug]?.includes(l);
-        const href = missing
-          ? ("/machines" as const)
-          : ({ pathname, params: slug ? { slug } : undefined } as never);
+        let href;
+        if (pathname === "/blog/[slug]" && slug) {
+          const target = blogMap[`${current}:${slug}`]?.[l];
+          href = target
+            ? ({ pathname, params: { slug: target } } as const)
+            : ("/blog" as const);
+        } else {
+          const missing = pathname === "/machines/[slug]" && slug && !availability[slug]?.includes(l);
+          href = missing
+            ? ("/machines" as const)
+            : ({ pathname, params: slug ? { slug } : undefined } as never);
+        }
         return (
           <Link
             key={l}

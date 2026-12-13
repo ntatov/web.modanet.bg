@@ -25,3 +25,26 @@ export function alternatesFor(
   languages["x-default"] = getPathname({ locale: x, href });
   return { canonical: getPathname({ locale, href }), languages };
 }
+
+/**
+ * Като alternatesFor, но за страници, чийто slug е различен на всеки език
+ * (статии в блога): slugs = език → slug на превода, включително текущия.
+ */
+export function alternatesForSlugs(
+  locale: AppLocale,
+  pathname: "/blog/[slug]",
+  slugs: Partial<Record<AppLocale, string>>,
+): NonNullable<Metadata["alternates"]> {
+  const path = (l: AppLocale) => getPathname({ locale: l, href: { pathname, params: { slug: slugs[l]! } } });
+  const available = (Object.keys(slugs) as AppLocale[]).filter((l) => slugs[l]);
+  const languages: Record<string, string> = {};
+  for (const l of available) languages[hreflang[l]] = path(l);
+  if (available.length > 1) {
+    const x = available.includes(defaultLocale) ? defaultLocale : available[0];
+    languages["x-default"] = path(x);
+  }
+  return { canonical: path(locale), languages };
+}
+
+/** JSON за <script type="application/ld+json">, без възможност за затваряне на тага. */
+export const jsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");

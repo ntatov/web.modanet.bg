@@ -8,6 +8,7 @@
   "nav": {
     "label": "Glavna navigacija",
     "machines": "Mašine",
+    "blog": "Blog",
     "services": "Usluge",
     "gallery": "Galerija",
     "about": "O nama",
@@ -133,12 +134,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "B2B portal",
     "text": "Prijava za klijente i partnere.",
     "enter": "Prijava →",
     "blogTitle": "Blog",
     "blogText": "Vesti, saveti i vodiči o mašinama.",
-    "soon": "Uskoro"
+    "soon": "Uskoro",
+    "allPosts": "Svi članci →"
   },
   "cta": {
     "title": "Tražite mašinu? Recite nam šta krojite.",
@@ -149,6 +151,7 @@
     "machines": "Mašine",
     "catalog": "Katalog",
     "services": "Usluge",
+    "blog": "Blog",
     "company": "Firma",
     "about": "O nama",
     "portal": "Portal",
@@ -185,5 +188,16 @@
     "title": "Stranica nije pronađena",
     "text": "Adresa je pogrešna ili stranica više ne postoji.",
     "back": "Na početnu"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Praktični članci o krojenju, slaganju krojnih šablona i mašinama za tekstilnu i nameštajnu proizvodnju.",
+    "empty": "Članci uskoro.",
+    "read": "Pročitaj članak →",
+    "back": "← Svi članci",
+    "ctaTitle": "Imate pitanje o vašoj proizvodnji?",
+    "ctaText": "Pošaljite upit i odgovorićemo u roku od 24 sata.",
+    "ctaInquiry": "Pošaljite upit",
+    "ctaMachine": "Pogledajte mašinu: {name}"
   }
 }

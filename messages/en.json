@@ -8,6 +8,7 @@
   "nav": {
     "label": "Main navigation",
     "machines": "Machines",
+    "blog": "Blog",
     "services": "Services",
     "gallery": "Gallery",
     "about": "About us",
@@ -133,12 +134,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "B2B Portal",
     "text": "Sign-in for customers and partners.",
     "enter": "Sign in →",
     "blogTitle": "Blog",
     "blogText": "News, tips and guides for the machines.",
-    "soon": "Coming soon"
+    "soon": "Coming soon",
+    "allPosts": "All articles →"
   },
   "cta": {
     "title": "Looking for a machine? Tell us what you cut.",
@@ -149,6 +151,7 @@
     "machines": "Machines",
     "catalog": "Catalog",
     "services": "Services",
+    "blog": "Blog",
     "company": "Company",
     "about": "About us",
     "portal": "Portal",
@@ -185,5 +188,16 @@
     "title": "Page not found",
     "text": "The address is wrong or the page no longer exists.",
     "back": "Back to home"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Practical articles on cutting, marker making and machines for textile and furniture production.",
+    "empty": "Articles are coming soon.",
+    "read": "Read the article →",
+    "back": "← All articles",
+    "ctaTitle": "Have a question about your production?",
+    "ctaText": "Send an inquiry and we will reply within 24 hours.",
+    "ctaInquiry": "Send an inquiry",
+    "ctaMachine": "See the machine: {name}"
   }
 }

@@ -8,6 +8,7 @@
   "nav": {
     "label": "Navigare principală",
     "machines": "Mașini",
+    "blog": "Blog",
     "services": "Servicii",
     "gallery": "Galerie",
     "about": "Despre noi",
@@ -133,12 +134,13 @@
     }
   },
   "portal": {
-    "title": "Portal",
+    "title": "Portal B2B",
     "text": "Autentificare pentru clienți și parteneri.",
     "enter": "Intră →",
     "blogTitle": "Blog",
     "blogText": "Noutăți, sfaturi și ghiduri despre mașini.",
-    "soon": "În curând"
+    "soon": "În curând",
+    "allPosts": "Toate articolele →"
   },
   "cta": {
     "title": "Căutați o mașină? Spuneți-ne ce croiți.",
@@ -149,6 +151,7 @@
     "machines": "Mașini",
     "catalog": "Catalog",
     "services": "Servicii",
+    "blog": "Blog",
     "company": "Companie",
     "about": "Despre noi",
     "portal": "Portal",
@@ -185,5 +188,16 @@
     "title": "Pagina nu a fost găsită",
     "text": "Adresa este greșită sau pagina nu mai există.",
     "back": "Înapoi la prima pagină"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Articole practice despre croit, încadrarea tiparelor și mașini pentru producția textilă și de mobilier.",
+    "empty": "Articolele vor apărea în curând.",
+    "read": "Citește articolul →",
+    "back": "← Toate articolele",
+    "ctaTitle": "Aveți o întrebare despre producția dumneavoastră?",
+    "ctaText": "Trimiteți o cerere și vă răspundem în 24 de ore.",
+    "ctaInquiry": "Trimiteți o cerere",
+    "ctaMachine": "Vedeți mașina: {name}"
   }
 }

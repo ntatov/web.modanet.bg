@@ -5,7 +5,8 @@ import { enabledLocales, type AppLocale } from "@/i18n/routing";
 import { ContactCta } from "@/components/ContactCta";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { ButtonLink, Container, Eyebrow, MachineImage, SectionTitle, TextLink, VideoCard } from "@/components/ui";
-import { featuredIds, getCategoryName, heroSlideIds, getProducts, portalUrl, videoIds } from "@/lib/catalog";
+import { featuredIds, getCategoryName, getProducts, heroSlideIds, portalUrl, videoIds } from "@/lib/catalog";
+import { getPosts } from "@/lib/blog";
 import { inquiryHref } from "@/lib/mail";
 import { alternatesFor } from "@/lib/seo";
 
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 export default async function Home({ params }: PageProps<"/[locale]">) {
   const { locale } = (await params) as { locale: AppLocale };
   setRequestLocale(locale);
+  const posts = getPosts(locale).slice(0, 3);
   const [t, th, tv, ts, ta, tp, tc, list, inquiry] = await Promise.all([
     getTranslations({ locale, namespace: "hero" }),
     getTranslations({ locale, namespace: "home" }),
@@ -222,10 +224,39 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
               <span className="font-bold text-accent-ink">{tp("enter")}</span>
             </a>
             <div className="flex flex-col gap-2 rounded-[20px] bg-surface p-8">
-              <span className="text-[13px] font-bold text-muted">blog.modanet.bg</span>
+              <span className="text-[13px] font-bold text-muted">modanet.bg/blog</span>
               <span className="text-[26px] font-extrabold">{tp("blogTitle")}</span>
               <span className="text-[15px] leading-normal text-muted">{tp("blogText")}</span>
-              <span className="font-bold text-muted">{tp("soon")}</span>
+              {posts.length ? (
+                <>
+                  <ul className="mt-2 flex flex-col gap-2">
+                    {posts.map((p) => (
+                      <li key={p.slug} className="flex items-center gap-3">
+                        {p.image ? (
+                          <MachineImage
+                            file={p.image}
+                            alt={p.imageAlt ?? p.title}
+                            placeholder=""
+                            pad="p-1"
+                            className="h-14 w-20 shrink-0 rounded-lg border border-line"
+                          />
+                        ) : null}
+                        <Link
+                          href={{ pathname: "/blog/[slug]", params: { slug: p.slug } }}
+                          className="font-bold hover:text-accent-ink hover:underline"
+                        >
+                          {p.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <Link href="/blog" className="mt-2 font-bold text-accent-ink">
+                    {tp("allPosts")}
+                  </Link>
+                </>
+              ) : (
+                <span className="font-bold text-muted">{tp("soon")}</span>
+              )}
             </div>
           </div>
         </Container>
